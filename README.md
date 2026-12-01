@@ -12,8 +12,8 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 29 | 3 |
-| [Business Operations](#business-operations) | 271 | 40 |
-| [Marketing & Communications](#marketing--communications) | 68 | 7 |
+| [Business Operations](#business-operations) | 270 | 40 |
+| [Marketing & Communications](#marketing--communications) | 69 | 8 |
 | [Sales & Business Development](#sales--business-development) | 77 | 25 |
 | [Human Resources](#human-resources) | 54 | 10 |
 
@@ -59,7 +59,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>271 open roles</sub>
+<sub>270 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -126,7 +126,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Mark Anthony Group** | Quality Systems Technician, Co-op | Vancouver, BC | — | Nov 20 | [Apply ↗](https://coawp.com/go/8b1a999a-7cd1-4751-b686-d8f9a09d69ce?from=github-business) |
 | **Agropur** | Shipper, Student | Toronto, ON | — | Nov 19 | [Apply ↗](https://coawp.com/go/a0ce4a74-dea6-4c23-bbaa-f7b75d0d1519?from=github-business) |
 | **Cintas** | Intern | Mississauga, ON | — | Nov 19 | [Apply ↗](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business) |
-| **Hatch** | Commercial, Intern | Mississauga, ON | Winter 2027<br><sub>4 months</sub> | Nov 19 | [Apply ↗](https://coawp.com/go/bebce688-7360-4532-9785-d01f1c8df259?from=github-business) |
 | **iA Financial Group** | Plan Administrator, Student<br><sub>Requires French</sub> | Québec, QC<br>Montréal, QC | Winter 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/961277eb-d169-485c-ad9c-0a5aa9b1b07e?from=github-business) |
 | **OLG** | Customer Care Premium Services, Intern | Sault Ste. Marie, ON | Winter 2027<br><sub>4 months</sub> | Nov 19 | [Apply ↗](https://coawp.com/go/3c66dca9-ddd3-49c4-ad1d-f86823933d85?from=github-business) |
 | **Saputo** | Maintenance Attendant, Intern | Tavistock, ON | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/4b0bd08a-2b7a-49b0-a4bd-6ed95f02433e?from=github-business) |
@@ -339,13 +338,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>68 open roles</sub>
+<sub>69 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Veolia** | Market & Competitive Intelligence, Intern | Oakville, ON | — | Nov 30 | [Apply ↗](https://coawp.com/go/16c62f9e-c8d6-48c8-81a4-40a17c292183?from=github-business) |
 | **BMO** | Marketing Coordinator, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/7d5c6ef2-3af8-4da5-bd34-1b1abb9b6d55?from=github-business) |
 | ↳ | Marketing Coordinator, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/33242254-8dd7-4535-8727-57f1356f9f12?from=github-business) |
+| **Kenvue** | HCP, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/a664fdeb-b797-4ec8-9448-2ad9f1696300?from=github-business) |
 | **SOTI** | Field & Channel Marketing, Intern | Mississauga, ON | Winter 2027<br><sub>12 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/228861d2-a59c-4bad-ad8b-1eda15d0910d?from=github-business) |
 | **Tenaris** | Communications, Intern | Sault Ste. Marie, ON | — | Nov 28 | [Apply ↗](https://coawp.com/go/2219b3bb-a40b-4874-ae4a-1c43975ab56c?from=github-business) |
 | **Calgary Sports and Entertainment Corporation** | Marketing, Intern | Calgary, AB | 8 months | Nov 27 | [Apply ↗](https://coawp.com/go/e0fdb007-65a7-462e-8804-14dcecf589a0?from=github-business) |
