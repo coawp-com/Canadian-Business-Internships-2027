@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**501 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**499 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -12,9 +12,9 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 29 | 3 |
-| [Business Operations](#business-operations) | 274 | 50 |
+| [Business Operations](#business-operations) | 271 | 50 |
 | [Marketing & Communications](#marketing--communications) | 68 | 8 |
-| [Sales & Business Development](#sales--business-development) | 76 | 26 |
+| [Sales & Business Development](#sales--business-development) | 77 | 27 |
 | [Human Resources](#human-resources) | 54 | 11 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
@@ -59,7 +59,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>274 open roles</sub>
+<sub>271 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -257,7 +257,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **AtkinsRéalis** | Procurement, Co-op | Canada | Winter 2027<br><sub>4, 8, 12 or 16 months</sub> | Oct 15 | [Apply ↗](https://coawp.com/go/f0e4c686-8a6c-4ec8-9661-446265e8fbe7?from=github-business) |
 | **Hitachi** | CI Maturity Development, Intern | Stoney Creek, ON | Winter 2027<br><sub>6 months</sub> | Oct 15 | [Apply ↗](https://coawp.com/go/853afd4c-bd34-46e8-a78a-71783b05fbf7?from=github-business) |
 | **Nutrien** | Planning and Delivery, Co-op | Saskatoon, SK | Winter 2027<br><sub>12 months</sub> | Oct 15 | [Apply ↗](https://coawp.com/go/df0b4b6b-582d-4f7e-a75b-7ab807cf68ae?from=github-business) |
-| **Thermo Fisher** | Operations Strategy, Co-op | Mississauga, ON | — | Oct 15 | [Apply ↗](https://coawp.com/go/aaf4de16-b016-40db-b1e0-e93d9c68c984?from=github-business) |
 | **Bombardier** | Continuous Improvement Agent, Intern | Saint-Laurent, QC | Winter 2027<br><sub>8 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/c19d696d-1657-406b-88b6-a78bc4b75d4d?from=github-business) |
 | ↳ | Continuous Improvement Agent, Intern | Saint-Laurent, QC | Winter 2027<br><sub>8 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/25d302c6-a7e4-4a4a-8037-ec0ce4eda38f?from=github-business) |
 | **DMG Blockchain** | Electronics Recycling & Circular Economy, Co-op | Delta, BC | — | Oct 13 | [Apply ↗](https://coawp.com/go/e61b58aa-1618-4c71-8079-1a31249e2b4d?from=github-business) |
@@ -317,8 +316,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Expresco Foods** | Production Planning & Import, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Sep 24 | [Apply ↗](https://coawp.com/go/fa92d47e-7686-4346-943b-f59bc701568f?from=github-business) |
 | **Bird Construction** | Supply Chain Coordinator, Student | Edmonton, AB | Winter 2027<br><sub>4 or 8 months</sub> | Sep 23 | [Apply ↗](https://coawp.com/go/f1377e1b-6255-46b3-ac54-9ad4d474e1c4?from=github-business) |
 | **Parrish & Heimbecker** | Operations, Intern | Manitoba | 4 months | Sep 23 | [Apply ↗](https://coawp.com/go/129f4bda-519e-48cf-9803-ac9af96cae14?from=github-business) |
-| **Thermo Fisher** | Equipment & Facility Maintenance, Co-op | Mississauga, ON | — | Sep 22 | [Apply ↗](https://coawp.com/go/4f9634fc-f86f-465a-b8ea-6e814b317787?from=github-business) |
-| **EQ Bank** | Commercial Portfolio Management, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/e425fc82-2a5c-4e8e-be10-6e6f5cb9da41?from=github-business) |
 | **Fleetway** | Forestry Operations, Intern | Saint-Léonard, NB | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/d5ae7306-262a-449d-ab89-332b4eb5dff7?from=github-business) |
 | **J.D. Irving** | Forestry Operations, Intern | Saint-Léonard, NB | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/6f1ef988-57f5-4333-a59f-11ea733c8fb6?from=github-business) |
 | **Capital Power** | Supply Chain Summer Student | Edmonton, AB | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/8974b2a9-e90d-4379-9120-60a4fcd3206a?from=github-business) |
@@ -419,7 +416,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Sales & Business Development
 
-<sub>76 open roles</sub>
+<sub>77 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -443,6 +440,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Route Sales Representative, Intern | Cambridge, ON<br>Waterloo, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/c936423b-7be3-48f3-89f1-727b0c7a4f9f?from=github-business) |
 | ↳ | Route Sales Representative, Intern | Sarnia, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/f4e2b275-2741-4419-bb11-5668db18a11f?from=github-business) |
 | ↳ | Route Sales Representative, Intern | London, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/26549060-5aeb-4ccb-9414-2d505980955a?from=github-business) |
+| ↳ | Route Sales Representative, Intern | Brockville, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/628fe820-be5c-45f7-8f74-2f95bc2ce932?from=github-business) |
 | ↳ | Route Sales Representative, Intern | Brockville, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/f7414cb8-d98e-4e0c-b824-ec610ff31689?from=github-business) |
 | ↳ | Route Sales Representative, Intern | Greater Sudbury, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/8641cfff-2df1-42a8-8b97-8930b79a59d9?from=github-business) |
 | ↳ | Route Sales Representative, Intern | Greater Sudbury, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/fb59c1dd-6934-4a4a-ac0c-c2e4bec1cd1e?from=github-business) |
