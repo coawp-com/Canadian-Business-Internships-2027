@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**496 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**499 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -11,8 +11,8 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 29 | 5 |
-| [Business Operations](#business-operations) | 264 | 47 |
+| [Consulting & Strategy](#consulting--strategy) | 30 | 6 |
+| [Business Operations](#business-operations) | 266 | 49 |
 | [Marketing & Communications](#marketing--communications) | 72 | 19 |
 | [Sales & Business Development](#sales--business-development) | 78 | 27 |
 | [Human Resources](#human-resources) | 53 | 12 |
@@ -21,10 +21,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>29 open roles</sub>
+<sub>30 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **AltaGas** | Chief of Staff Office, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/64113d24-ca04-4320-9646-96c4705c722c?from=github-business) |
 | **Veolia** | Market & Competitive Intelligence, Intern | Oakville, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/adee1dd5-c6a1-43c3-b22a-7bdc0897996d?from=github-business) |
 | **FTI Consulting** | Construction Projects & Assets, Intern | Montréal, QC | Winter 2027<br><sub>5 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/479bd8e0-ff27-42df-b362-ca400dffa802?from=github-business) |
 | **IQVIA** | Analyst, Co-op | Mississauga, ON<br>Kirkland, QC | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/e419dbc3-46ca-48d9-a311-97987d29c14a?from=github-business) |
@@ -59,10 +60,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>264 open roles</sub>
+<sub>266 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Federated Co-op Retail** | Clerk/​Cashier, Student | Saskatchewan | — | Dec 2 | [Apply ↗](https://coawp.com/go/0d75d43f-99f6-4a57-b930-cc6b770111a1?from=github-business) |
+| **Fleetway** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/daf7438f-770d-4c19-b095-f1799f7c7f9f?from=github-business) |
 | **Kiewit** | Supply Chain, Intern | Laval, QC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/d33e85af-97ef-4c5c-ae7a-62b15d4ec5ab?from=github-business) |
 | **Veolia** | Process Engineering, Co-op | Oakville, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/782e29e1-865f-4da8-9029-f692ded390f7?from=github-business) |
 | **Federated Co-op Retail** | Grocery Clerk, Student | Meadow Lake, SK | — | Dec 1 | [Apply ↗](https://coawp.com/go/92fc0577-ab34-4f1b-9742-c7e2b61904bb?from=github-business) |
