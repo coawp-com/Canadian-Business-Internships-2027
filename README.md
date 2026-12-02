@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**488 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**489 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -13,7 +13,7 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 28 | 4 |
 | [Business Operations](#business-operations) | 261 | 41 |
-| [Marketing & Communications](#marketing--communications) | 71 | 17 |
+| [Marketing & Communications](#marketing--communications) | 72 | 18 |
 | [Sales & Business Development](#sales--business-development) | 77 | 26 |
 | [Human Resources](#human-resources) | 51 | 11 |
 
@@ -328,13 +328,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>71 open roles</sub>
+<sub>72 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Klick Health** | Assistant Medical Writer, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/ae80fc78-0afc-4f2b-9890-95a09b12487c?from=github-business) |
 | ↳ | Media Planning Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/b9c4feec-f9c9-4299-bd44-a961afcd8174?from=github-business) |
 | ↳ | Paid Search Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/e37132d2-c6d6-473a-a740-f58594eed8c5?from=github-business) |
+| ↳ | Paid Social Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/90e8ca60-d962-4eef-bb87-43a8b3cf2861?from=github-business) |
 | ↳ | Programmatic Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/df119130-ec13-49a1-a92f-f738e28cc1da?from=github-business) |
 | ↳ | Associate Medical Editor, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/65c524b6-57de-4c26-8b40-c93943b17202?from=github-business) |
 | ↳ | Junior Copywriter, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a6fcf8cf-110c-4af3-a964-80c7ad7a1517?from=github-business) |
