@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**499 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**502 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -12,9 +12,9 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 30 | 6 |
-| [Business Operations](#business-operations) | 266 | 49 |
-| [Marketing & Communications](#marketing--communications) | 72 | 19 |
-| [Sales & Business Development](#sales--business-development) | 78 | 27 |
+| [Business Operations](#business-operations) | 267 | 51 |
+| [Marketing & Communications](#marketing--communications) | 73 | 20 |
+| [Sales & Business Development](#sales--business-development) | 79 | 28 |
 | [Human Resources](#human-resources) | 53 | 12 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
@@ -60,13 +60,15 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>266 open roles</sub>
+<sub>267 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **WTW** | Pension Outsourcing Analyst, Intern | Montréal, QC<br>Toronto, ON<br><sub>Hybrid</sub> | — | Dec 2 | [Apply ↗](https://coawp.com/go/c7933e6c-447a-4318-b995-ec131e2752bb?from=github-business) |
 | **Federated Co-op Retail** | Clerk/​Cashier, Student | Saskatchewan | — | Dec 2 | [Apply ↗](https://coawp.com/go/0d75d43f-99f6-4a57-b930-cc6b770111a1?from=github-business) |
 | **Fleetway** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/daf7438f-770d-4c19-b095-f1799f7c7f9f?from=github-business) |
-| **Kiewit** | Supply Chain, Intern | Laval, QC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/d33e85af-97ef-4c5c-ae7a-62b15d4ec5ab?from=github-business) |
+| **Ontario Energy Board** | Facilities – Business Continuity Management, Co-op | Toronto, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/a77a3703-4640-48e3-bccf-8afa46f7c9f2?from=github-business) |
+| ↳ | Procurement, Co-op | Toronto, ON | 8 months | Dec 1 | [Apply ↗](https://coawp.com/go/19465cea-bf70-485f-a29e-92c16c3cd14b?from=github-business) |
 | **Veolia** | Process Engineering, Co-op | Oakville, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/782e29e1-865f-4da8-9029-f692ded390f7?from=github-business) |
 | **Federated Co-op Retail** | Grocery Clerk, Student | Meadow Lake, SK | — | Dec 1 | [Apply ↗](https://coawp.com/go/92fc0577-ab34-4f1b-9742-c7e2b61904bb?from=github-business) |
 | **City of St. Thomas** | Public Works, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/818446a1-9f94-49a8-9f81-de6bd541ba5d?from=github-business) |
@@ -157,7 +159,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Saputo** | Maintenance Administrator, Intern | Port Coquitlam, BC | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/468b3722-2066-44fc-8ae5-1ea67775f62f?from=github-business) |
 | **Zurich Canada** | Multinational Servicing, Intern | Toronto, ON | 12 months | Nov 16 | [Apply ↗](https://coawp.com/go/3db27f1d-8528-4129-9f66-e483157f9f47?from=github-business) |
 | **Federated Co-op Retail** | Gas Bar Attendant, Student | North Battleford, SK | — | Nov 16 | [Apply ↗](https://coawp.com/go/b6b03a9b-14d2-42d8-b650-1ea37928e695?from=github-business) |
-| **Fanshawe Student Union** | Gamesroom Host, Intern | London, ON | — | Nov 16 | [Apply ↗](https://coawp.com/go/10f5a205-c8bf-4d19-a396-29dcc28078df?from=github-business) |
 | **Fleetway** | Sawmill Operator – Veneer Sawmill, Student | New Brunswick | Summer 2027<br><sub>4 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/ec0eaf2f-2ddd-49f3-9898-c8bb11e52067?from=github-business) |
 | **J.D. Irving** | Sawmill Operator – Veneer Sawmill, Student | New Brunswick | Summer 2027<br><sub>4 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/306c3692-2984-46a3-8dc7-bb86a33b71f6?from=github-business) |
 | **City of St. Thomas** | Housekeeping/​Laundry, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/db11632b-917b-4fd6-b5ad-7c9dbfca415f?from=github-business) |
@@ -335,7 +336,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>72 open roles</sub>
+<sub>73 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -346,6 +347,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Programmatic Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/df119130-ec13-49a1-a92f-f738e28cc1da?from=github-business) |
 | ↳ | Associate Medical Editor, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/65c524b6-57de-4c26-8b40-c93943b17202?from=github-business) |
 | ↳ | Junior Copywriter, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a6fcf8cf-110c-4af3-a964-80c7ad7a1517?from=github-business) |
+| **OLG** | PlaySmart Program Delivery, Intern | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/4be302be-f387-4c4e-a8c9-5b939aeb187e?from=github-business) |
 | **City of St. Thomas** | Marketing Assistant, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/e8e47472-8e3d-4fa4-a458-9471f67a40a9?from=github-business) |
 | ↳ | Tourism Assistant, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/3398cb3d-04a4-4b17-855a-cdf2b4620fc7?from=github-business) |
 | **Bruce Power** | Communications Development, Intern | Canada | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/50498ddd-2588-4e03-b78e-a36ac52f7fd5?from=github-business) |
@@ -416,12 +418,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Sales & Business Development
 
-<sub>78 open roles</sub>
+<sub>79 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Klick Health** | Pitch Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/2064e8ae-b63f-42d2-8ead-461709ef5e5c?from=github-business) |
 | **Norfolk County** | Economic Development and Tourism Ambassador, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/38b7cd0f-c94f-409f-aa6e-6be476c45216?from=github-business) |
+| **Snowflake** | Sales Development Representative, Intern | Toronto, ON | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/f52d30d6-7939-469b-84f3-3a1871bf3350?from=github-business) |
 | **PepsiCo** | Route Sales Representative, Intern | Brampton, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/63bf4254-455a-4e1c-8482-fbd8349b9ec6?from=github-business) |
 | ↳ | Route Sales Representative, Intern | Toronto, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/4f362909-f928-432f-b5e1-090144af303c?from=github-business) |
 | ↳ | Route Sales Representative, Intern | Kingston, ON | 5 months | Nov 30 | [Apply ↗](https://coawp.com/go/f32d6eb8-0222-45dc-bd04-7db11333b386?from=github-business) |
