@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**495 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**496 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -12,7 +12,7 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 29 | 5 |
-| [Business Operations](#business-operations) | 263 | 46 |
+| [Business Operations](#business-operations) | 264 | 47 |
 | [Marketing & Communications](#marketing--communications) | 72 | 19 |
 | [Sales & Business Development](#sales--business-development) | 78 | 27 |
 | [Human Resources](#human-resources) | 53 | 12 |
@@ -59,10 +59,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>263 open roles</sub>
+<sub>264 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Kiewit** | Supply Chain, Intern | Laval, QC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/d33e85af-97ef-4c5c-ae7a-62b15d4ec5ab?from=github-business) |
 | **Veolia** | Process Engineering, Co-op | Oakville, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/782e29e1-865f-4da8-9029-f692ded390f7?from=github-business) |
 | **Federated Co-op Retail** | Grocery Clerk, Student | Meadow Lake, SK | — | Dec 1 | [Apply ↗](https://coawp.com/go/92fc0577-ab34-4f1b-9742-c7e2b61904bb?from=github-business) |
 | **City of St. Thomas** | Public Works, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/818446a1-9f94-49a8-9f81-de6bd541ba5d?from=github-business) |
