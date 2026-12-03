@@ -11,8 +11,8 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 30 | 6 |
-| [Business Operations](#business-operations) | 267 | 51 |
+| [Consulting & Strategy](#consulting--strategy) | 29 | 5 |
+| [Business Operations](#business-operations) | 268 | 52 |
 | [Marketing & Communications](#marketing--communications) | 73 | 20 |
 | [Sales & Business Development](#sales--business-development) | 79 | 28 |
 | [Human Resources](#human-resources) | 53 | 12 |
@@ -21,12 +21,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>30 open roles</sub>
+<sub>29 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **AltaGas** | Chief of Staff Office, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/64113d24-ca04-4320-9646-96c4705c722c?from=github-business) |
-| **Veolia** | Market & Competitive Intelligence, Intern | Oakville, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/adee1dd5-c6a1-43c3-b22a-7bdc0897996d?from=github-business) |
 | **FTI Consulting** | Construction Projects & Assets, Intern | Montréal, QC | Winter 2027<br><sub>5 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/479bd8e0-ff27-42df-b362-ca400dffa802?from=github-business) |
 | **IQVIA** | Analyst, Co-op | Mississauga, ON<br>Kirkland, QC | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/e419dbc3-46ca-48d9-a311-97987d29c14a?from=github-business) |
 | **Manulife** | Strategy, Co-op | Toronto, ON<br>Waterloo, ON<br><sub>+1 more</sub> | Winter 2027<br><sub>4 or 8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/29deef7e-e53e-4361-a514-66e36e52fcde?from=github-business) |
@@ -60,10 +59,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>267 open roles</sub>
+<sub>268 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Mastronardi Produce** | Grader – Midnights, Student | Kingsville, ON | — | Dec 2 | [Apply ↗](https://coawp.com/go/c82069d2-3cc3-45ec-aa45-d7ebf84de3bc?from=github-business) |
 | **WTW** | Pension Outsourcing Analyst, Intern | Montréal, QC<br>Toronto, ON<br><sub>Hybrid</sub> | — | Dec 2 | [Apply ↗](https://coawp.com/go/c7933e6c-447a-4318-b995-ec131e2752bb?from=github-business) |
 | **Federated Co-op Retail** | Clerk/​Cashier, Student | Saskatchewan | — | Dec 2 | [Apply ↗](https://coawp.com/go/0d75d43f-99f6-4a57-b930-cc6b770111a1?from=github-business) |
 | **Fleetway** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/daf7438f-770d-4c19-b095-f1799f7c7f9f?from=github-business) |
