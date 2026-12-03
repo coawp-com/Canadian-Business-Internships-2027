@@ -11,11 +11,11 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 29 | 5 |
-| [Business Operations](#business-operations) | 269 | 52 |
-| [Marketing & Communications](#marketing--communications) | 73 | 20 |
-| [Sales & Business Development](#sales--business-development) | 79 | 28 |
-| [Human Resources](#human-resources) | 53 | 12 |
+| [Consulting & Strategy](#consulting--strategy) | 29 | 4 |
+| [Business Operations](#business-operations) | 269 | 41 |
+| [Marketing & Communications](#marketing--communications) | 73 | 19 |
+| [Sales & Business Development](#sales--business-development) | 79 | 27 |
+| [Human Resources](#human-resources) | 53 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
