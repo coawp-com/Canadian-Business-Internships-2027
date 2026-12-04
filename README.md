@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**487 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**486 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 26 | 5 |
-| [Business Operations](#business-operations) | 261 | 44 |
+| [Business Operations](#business-operations) | 260 | 44 |
 | [Marketing & Communications](#marketing--communications) | 70 | 22 |
 | [Sales & Business Development](#sales--business-development) | 78 | 29 |
 | [Human Resources](#human-resources) | 52 | 11 |
@@ -56,7 +56,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>261 open roles</sub>
+<sub>260 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -300,7 +300,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Contracts and Legal Services, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Sep 27 | [Apply ↗](https://coawp.com/go/0ed759f1-1656-44a0-b82f-6276771090bd?from=github-business) |
 | **Parrish & Heimbecker** | Information Technology, Intern | Winnipeg, MB<br>Cambridge, ON | 4 months | Sep 25 | [Apply ↗](https://coawp.com/go/38708a2b-8014-4ab0-85a3-9a08a7051b1f?from=github-business) |
 | **P&G** | Product Supply, Co-op | Canada | Summer 2027<br><sub>4 months</sub> | Sep 24 | [Apply ↗](https://coawp.com/go/3c8b360b-f916-4495-bfe0-99e299c45ceb?from=github-business) |
-| **Teck** | Business Systems Analyst, Co-op | Toronto, ON | Winter 2027<br><sub>8 months</sub> | Sep 24 | [Apply ↗](https://coawp.com/go/a5bdc16a-74ff-43dd-bce8-aa04df0f09c9?from=github-business) |
 | **Expresco Foods** | Production Planning & Import, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Sep 24 | [Apply ↗](https://coawp.com/go/fa92d47e-7686-4346-943b-f59bc701568f?from=github-business) |
 | **Bird Construction** | Supply Chain Coordinator, Student | Edmonton, AB | Winter 2027<br><sub>4 or 8 months</sub> | Sep 23 | [Apply ↗](https://coawp.com/go/f1377e1b-6255-46b3-ac54-9ad4d474e1c4?from=github-business) |
 | **Parrish & Heimbecker** | Operations, Intern | Manitoba | 4 months | Sep 23 | [Apply ↗](https://coawp.com/go/129f4bda-519e-48cf-9803-ac9af96cae14?from=github-business) |
