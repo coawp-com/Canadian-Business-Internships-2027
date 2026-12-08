@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**302 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**300 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Montréal, Saint John and Calgary. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,9 +14,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 19 | 3 |
-| [Business Operations](#business-operations) | 163 | 12 |
+| [Business Operations](#business-operations) | 162 | 12 |
 | [Marketing & Communications](#marketing--communications) | 47 | 15 |
-| [Sales & Business Development](#sales--business-development) | 36 | 3 |
+| [Sales & Business Development](#sales--business-development) | 35 | 3 |
 | [Human Resources](#human-resources) | 37 | 10 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
@@ -51,7 +51,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>163 open roles</sub>
+<sub>162 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -212,7 +212,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **J.D. Irving** | Operations, Intern | Saint John, NB | Winter 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/cd13002b-e68a-4350-b73f-22c34f969b74?from=github-business) |
 | **Parrish & Heimbecker** | Operations, Intern | North Battleford, SK | 4 months | Sep 18 | [Apply ↗](https://coawp.com/go/e80932ec-b730-4cd6-afe0-7a5d08883675?from=github-business) |
 | ↳ | Operations, Intern | Biggar, SK | 4 months | Sep 18 | [Apply ↗](https://coawp.com/go/58b688ce-eb56-416a-9ebc-a6cab10859fb?from=github-business) |
-| **Arc'teryx** | Warehouse Automation Processes, Co-op | New Westminster, BC<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Sep 16 | [Apply ↗](https://coawp.com/go/7dfec950-45c1-4eaa-a5e7-1cbdff8e4317?from=github-business) |
 | **GoMaterials** | Supply Chain Operations, Intern | Montréal, QC<br>Canada<br><sub>Hybrid</sub> | Winter 2027<br><sub>4 or 8 months</sub> | Sep 9 | [Apply ↗](https://coawp.com/go/9b7bd556-ab8a-4d83-8064-bf7a742ed7fd?from=github-business) |
 | **EMCO Corporation** | Strategic Development Program, Intern | Québec, QC | — | Sep 2 | [Apply ↗](https://coawp.com/go/804ebf98-cc57-497f-9272-07e24f506351?from=github-business) |
 | **Fleetway** | Woodlands, Co-op | New Brunswick<br>Truro, NS<br><sub>+3 more</sub> | Winter 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/0ca2042f-54e1-42be-84a3-4ecf290dd05e?from=github-business) |
@@ -279,7 +278,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Sales & Business Development
 
-<sub>36 open roles</sub>
+<sub>35 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -315,8 +314,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Honeywell** | Sales Operations – Building Automation Technologies, Intern<br><sub>Requires French</sub> | Quebec | — | Oct 22 | [Apply ↗](https://coawp.com/go/6c313340-2bf2-4edd-837d-767b624083b1?from=github-business) |
 | **Bombardier** | Sales Engineering – Business Aviation, Intern | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 14 | [Apply ↗](https://coawp.com/go/ef975f68-fcc3-468c-83f9-fc44989f3e27?from=github-business) |
 | ↳ | Sales Engineering – Business Aviation, Intern | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 14 | [Apply ↗](https://coawp.com/go/832f657b-cd2d-4b7f-87a3-648324601519?from=github-business) |
-| **Rocket Lab** | Business Development, Intern | Toronto, ON | Spring 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/2cd11741-77ee-4c47-b454-5808d4265e59?from=github-business) |
-| ↳ | Business Development, Intern | Toronto, ON | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/0f56b88c-b721-4d72-854a-b2e8d37e8676?from=github-business) |
+| **Rocket Lab** | Business Development, Intern | Toronto, ON | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/0f56b88c-b721-4d72-854a-b2e8d37e8676?from=github-business) |
 | **Rockwell Automation** | Technical Sales & Consulting, Intern | Brampton, ON<br>Cambridge, ON<br><sub>Hybrid, +2 more</sub> | — | Aug 31 | [Apply ↗](https://coawp.com/go/37557440-951e-4a51-944a-ec5fce6ea9b4?from=github-business) |
 | **CaptiveAire** | Technical Sales, Intern | Mississauga, ON | — | Aug 20 | [Apply ↗](https://coawp.com/go/7b62d0aa-7677-4d4b-8bb0-98e1f85c196b?from=github-business) |
 
