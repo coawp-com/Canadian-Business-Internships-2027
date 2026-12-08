@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**277 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**278 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Montréal, Saint John and Calgary. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 19 | 2 |
-| [Business Operations](#business-operations) | 147 | 7 |
+| [Business Operations](#business-operations) | 148 | 8 |
 | [Marketing & Communications](#marketing--communications) | 46 | 6 |
 | [Sales & Business Development](#sales--business-development) | 30 | 1 |
 | [Human Resources](#human-resources) | 35 | 7 |
@@ -51,10 +51,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>147 open roles</sub>
+<sub>148 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Parrish & Heimbecker** | Operations, Intern | Yorkton, SK | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/dc1ea37d-a1f5-4fd8-9fb5-b381b71baaf2?from=github-business) |
 | **Cargill** | Crop Input Summer Student | Vermilion, AB | — | Dec 7 | [Apply ↗](https://coawp.com/go/0942d5f0-bc81-4f43-99b2-53891ba34b77?from=github-business) |
 | ↳ | Crop Inputs Summer Student | Camrose, AB | — | Dec 4 | [Apply ↗](https://coawp.com/go/c97627a7-9461-468a-a532-7fec20a73d92?from=github-business) |
 | **PCL Construction** | Estimating, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/a6a91390-ff8e-4ced-8c37-9b1e3240db9e?from=github-business) |
