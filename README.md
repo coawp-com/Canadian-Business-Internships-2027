@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 19 | 2 |
-| [Business Operations](#business-operations) | 161 | 6 |
+| [Business Operations](#business-operations) | 161 | 7 |
 | [Marketing & Communications](#marketing--communications) | 47 | 6 |
 | [Sales & Business Development](#sales--business-development) | 35 | 1 |
 | [Human Resources](#human-resources) | 35 | 7 |
@@ -55,7 +55,8 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Cargill** | Crop Inputs Summer Student | Camrose, AB | — | Dec 4 | [Apply ↗](https://coawp.com/go/c97627a7-9461-468a-a532-7fec20a73d92?from=github-business) |
+| **Cargill** | Crop Input Summer Student | Vermilion, AB | — | Dec 7 | [Apply ↗](https://coawp.com/go/0942d5f0-bc81-4f43-99b2-53891ba34b77?from=github-business) |
+| ↳ | Crop Inputs Summer Student | Camrose, AB | — | Dec 4 | [Apply ↗](https://coawp.com/go/c97627a7-9461-468a-a532-7fec20a73d92?from=github-business) |
 | **PCL Construction** | Estimating, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/a6a91390-ff8e-4ced-8c37-9b1e3240db9e?from=github-business) |
 | **Hammond Power Solutions** | Sustainability, Co-op | Guelph, ON | Winter 2027<br><sub>4 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/5074a8f1-c69e-4694-9d4c-3b35884f8740?from=github-business) |
 | **Howmet Aerospace** | Continuous Improvement, Intern | Laval, QC | — | Dec 4 | [Apply ↗](https://coawp.com/go/62bd2938-27e3-4e88-bcb1-151b8c52cefb?from=github-business) |
@@ -133,7 +134,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Transport and Fleet, Intern | Saint-Laurent, QC | — | Nov 9 | [Apply ↗](https://coawp.com/go/bc400b3d-388e-4bc6-b91a-0d5b94a58f40?from=github-business) |
 | **Enterprise Mobility Canada** | Management Trainee, Intern | Lethbridge, AB | Summer 2027<br><sub>4 months</sub> | Nov 9 | [Apply ↗](https://coawp.com/go/0aa5ed64-f60c-48c9-afe5-8dc695ade6fb?from=github-business) |
 | **Bison Transport** | Customs, Student | Winnipeg, MB | — | Nov 8 | [Apply ↗](https://coawp.com/go/6f4f2f5b-1346-4ce0-9b8d-5566a1d44869?from=github-business) |
-| **Cargill** | Crop Input Summer Student | Vermilion, AB | — | Nov 8 | [Apply ↗](https://coawp.com/go/0942d5f0-bc81-4f43-99b2-53891ba34b77?from=github-business) |
 | **Spartan Controls** | Proposal Coordinator, Co-op | Calgary, AB | Summer 2027<br><sub>12 or 16 months</sub> | Nov 8 | [Apply ↗](https://coawp.com/go/270a2987-f0b0-44a1-877b-22375284949b?from=github-business) |
 | **ARC Resources** | Field Operations, Intern | Dawson Creek, BC | Summer 2027<br><sub>4 months</sub> | Nov 7 | [Apply ↗](https://coawp.com/go/fdc005d7-541d-4a7c-8ba9-c5b9056923e7?from=github-business) |
 | ↳ | Office Services, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Nov 6 | [Apply ↗](https://coawp.com/go/ae7bd15d-ccfc-4ec7-90b0-28f85264060f?from=github-business) |
