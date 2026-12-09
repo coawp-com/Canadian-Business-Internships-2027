@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**296 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**298 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Montréal, Saint John and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 21 | 5 |
-| [Business Operations](#business-operations) | 158 | 19 |
-| [Marketing & Communications](#marketing--communications) | 50 | 13 |
+| [Business Operations](#business-operations) | 159 | 20 |
+| [Marketing & Communications](#marketing--communications) | 51 | 14 |
 | [Sales & Business Development](#sales--business-development) | 31 | 1 |
 | [Human Resources](#human-resources) | 36 | 8 |
 
@@ -53,13 +53,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>158 open roles</sub>
+<sub>159 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cargill** | Crop Inputs Summer Student | Alberta | — | Dec 8 | [Apply ↗](https://coawp.com/go/ca6339da-13c5-4939-91d4-359b9946ea56?from=github-business) |
 | **Veolia** | Process Coordinator, Co-op | Oakville, ON<br><sub>Hybrid</sub> | — | Dec 8 | [Apply ↗](https://coawp.com/go/b88a5316-73e4-4826-9ea0-55b49f7381bc?from=github-business) |
 | **Parrish & Heimbecker** | Operations, Intern | Yorkton, SK | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/dc1ea37d-a1f5-4fd8-9fb5-b381b71baaf2?from=github-business) |
+| **De Havilland Aircraft of Canada** | Supply Chain, Intern | Calgary, AB | Winter 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/e12c3515-5472-4731-9f13-59cd53cee78d?from=github-business) |
 | **Town of Orangeville** | Finance Assistant, Intern | Orangeville, ON | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/5a6578b7-701e-4a73-aa5c-a9c0e988c37a?from=github-business) |
 | ↳ | Public Works, Student | Orangeville, ON | Winter 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/b3d4af67-68c3-4add-811e-b65a0ec9e0fb?from=github-business) |
 | **Cargill** | Crop Input Summer Student | Vermilion, AB | — | Dec 7 | [Apply ↗](https://coawp.com/go/0942d5f0-bc81-4f43-99b2-53891ba34b77?from=github-business) |
@@ -220,11 +221,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>50 open roles</sub>
+<sub>51 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Nokia** | Technical Documentation Writer, Intern | Canada<br><sub>Remote</sub> | Summer 2027<br><sub>2 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/0c040d39-b034-423f-9ff2-f3bac85762a9?from=github-business) |
+| **Klick Health** | Associate Video Editor, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/f4091625-ec26-4d5d-b28d-d8dc07b35089?from=github-business) |
 | **Town of Orangeville** | Tourism Ambassador, Intern | Orangeville, ON | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/d9649cfc-3dd9-4d03-aac0-1727b7d06d11?from=github-business) |
 | **Vive Crop Protection** | Marketing & Communications Assistant, Intern | Mississauga, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/47bc0cef-9b6d-4f4a-80ca-78efe318dccb?from=github-business) |
 | **Fanshawe Student Union** | Esports Caster/​On-Air Talent, Intern | London, ON | Winter 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/8c075723-6ec6-4149-aa0e-5701fdc22802?from=github-business) |
