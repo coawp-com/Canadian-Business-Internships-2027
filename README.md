@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**297 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**298 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Montréal, Calgary and Saint John. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -17,7 +17,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Business Operations](#business-operations) | 165 | 29 |
 | [Marketing & Communications](#marketing--communications) | 50 | 12 |
 | [Sales & Business Development](#sales--business-development) | 29 | 1 |
-| [Human Resources](#human-resources) | 32 | 5 |
+| [Human Resources](#human-resources) | 33 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
@@ -324,10 +324,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Human Resources
 
-<sub>32 open roles</sub>
+<sub>33 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Klick Health** | People Practices Coordinator, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/d50ea4ff-7efe-4748-a3c5-8a029a24c622?from=github-business) |
 | **Schaeffler** | Human Resources, Co-op | Stratford, ON | Winter 2027<br><sub>12 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/117bf101-4ef3-4eac-a591-adc1abd0a968?from=github-business) |
 | **StandardAero** | Talent Acquisition (HR), Intern | Winnipeg, MB | Winter 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/92184a41-9d27-4c1d-9ead-ced177332d88?from=github-business) |
 | **PCL Construction** | Human Resources, Intern | Halifax, NS | Winter 2027<br><sub>4 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/bc30eda3-c519-4db7-b730-5dd1c567c899?from=github-business) |
