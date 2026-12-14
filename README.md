@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**308 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**311 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Montréal, Saint John and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -13,9 +13,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 24 | 0 |
+| [Consulting & Strategy](#consulting--strategy) | 25 | 0 |
 | [Business Operations](#business-operations) | 167 | 34 |
-| [Marketing & Communications](#marketing--communications) | 44 | 4 |
+| [Marketing & Communications](#marketing--communications) | 46 | 4 |
 | [Sales & Business Development](#sales--business-development) | 34 | 1 |
 | [Human Resources](#human-resources) | 39 | 3 |
 
@@ -23,7 +23,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>24 open roles</sub>
+<sub>25 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -50,6 +50,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Strategy – CAPEX Project, Intern<br><sub>Requires French</sub> | Saint-Laurent, QC | Winter 2027<br><sub>8 months</sub> | Oct 7 | [Apply ↗](https://coawp.com/go/a6b7e0dc-fce1-420a-9a1f-c6a9f226daee?from=github-business) |
 | ↳ | Strategy – CAPEX Project, Intern<br><sub>Requires French</sub> | Saint-Laurent, QC | Winter 2027<br><sub>8 months</sub> | Oct 7 | [Apply ↗](https://coawp.com/go/d5e82614-12e8-4693-83a4-e90b242e69a2?from=github-business) |
 | **The Brattle Group** | Energy Analyst – Economics, Intern | Toronto, ON | Summer 2027 | Sep 18 | [Apply ↗](https://coawp.com/go/fed4ab76-1e3d-43b5-97ad-98beed203739?from=github-business) |
+| **Restaurant Brands International** | MBA Program, Intern | Toronto, ON | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/0a75f596-9664-49a4-8903-fc357656d23b?from=github-business) |
 | **Nuclear Promise X** | Nuclear Digital Consulting, Intern | Ontario<br><sub>Hybrid</sub> | — | Jul 27 | [Apply ↗](https://coawp.com/go/5910fe21-0eb4-46bd-909b-360a4c3ba6c3?from=github-business) |
 
 <p align="right"><sub><a href="#canadian-business-internships-2027">Back to top</a></sub></p>
@@ -232,7 +233,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>44 open roles</sub>
+<sub>46 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -263,6 +264,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Tourism Assistant, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/3398cb3d-04a4-4b17-855a-cdf2b4620fc7?from=github-business) |
 | **Norfolk County** | Corporate Communications Summer Student | Simcoe, ON | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/69585fb6-9ff1-47f0-8399-c6cc4d489550?from=github-business) |
 | **Kenvue** | HCP, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/a664fdeb-b797-4ec8-9448-2ad9f1696300?from=github-business) |
+| **SOTI** | Field & Channel Marketing, Intern | Mississauga, ON | Winter 2027<br><sub>12 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/228861d2-a59c-4bad-ad8b-1eda15d0910d?from=github-business) |
 | **Tenaris** | Communications, Intern | Sault Ste. Marie, ON | — | Nov 28 | [Apply ↗](https://coawp.com/go/2219b3bb-a40b-4874-ae4a-1c43975ab56c?from=github-business) |
 | **Fleetway** | Communications, Intern | Saint John, NB | Summer 2027<br><sub>4 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/0b5fdfd7-f021-4096-823a-8d69e08ec0e0?from=github-business) |
 | **J.D. Irving** | Communications, Intern | Saint John, NB | Summer 2027<br><sub>4 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/f18ebf31-dc32-4d32-bf3d-cccdf9287db9?from=github-business) |
@@ -280,6 +282,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Brand Marketing, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/da2f8754-36b2-46ae-8a1d-1ce5e607a51a?from=github-business) |
 | ↳ | Communications – Operational Excellence, Intern | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/0c369f72-8a66-4d53-b8c0-bc02246a7147?from=github-business) |
 | ↳ | Communications Operational Excellence, Intern | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/89a7e53f-e4c7-4684-aab5-567db517eca6?from=github-business) |
+| **SOTI** | Product Marketing, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/d3a28305-e981-4060-ad80-1b2a2c56dfed?from=github-business) |
 
 <p align="right"><sub><a href="#canadian-business-internships-2027">Back to top</a></sub></p>
 
