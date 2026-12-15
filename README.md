@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**383 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**386 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,9 +14,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 27 | 4 |
-| [Business Operations](#business-operations) | 216 | 58 |
+| [Business Operations](#business-operations) | 218 | 60 |
 | [Marketing & Communications](#marketing--communications) | 52 | 6 |
-| [Sales & Business Development](#sales--business-development) | 42 | 3 |
+| [Sales & Business Development](#sales--business-development) | 43 | 4 |
 | [Human Resources](#human-resources) | 46 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
@@ -59,16 +59,18 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>216 open roles</sub>
+<sub>218 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Municipality of Chatham-Kent** | Clerical Assistant – Senior Services, Student | Chatham, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/e2c0e20f-bd42-4b0c-8ed4-6fc79c220a51?from=github-business) |
 | **City of Thunder Bay** | Administrative Support Worker – EMS, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/eb776dab-3ed1-41de-b35a-389d309bb81f?from=github-business) |
 | ↳ | Clerical Support Worker, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/99ea56e9-e38f-4bff-97d2-6f851c618d46?from=github-business) |
 | ↳ | Clerk – Clubhouse, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/3368c35c-8adb-40ee-8f49-7d632e5f91a5?from=github-business) |
 | ↳ | Facility Operator, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/090b8cb0-0880-48e7-b7d1-71d4d6444ca5?from=github-business) |
 | ↳ | Solid Waste & Recycling Analyst, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/f89e2832-737d-400d-9b91-96b5159b4971?from=github-business) |
 | ↳ | Travel Counsellor, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/adc92041-3754-4ede-bfdc-2a593eb7df3e?from=github-business) |
+| **Town of Lakeshore** | Parks and Trails, Intern | Belle River, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/bfeaf961-3cf1-4c15-ba86-0f244de7eeb8?from=github-business) |
 | **Kensington Tours** | Event, Intern | Toronto, ON | 12 months | Dec 14 | [Apply ↗](https://coawp.com/go/0822d32f-6175-48b9-a24f-d6c1441724de?from=github-business) |
 | **S&C Electric Company** | Lean Manufacturing Support, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/7cdc914a-290e-4444-8451-d711f86eb262?from=github-business) |
 | **Town of Bracebridge** | Public Works Operations, Student | Bracebridge, ON | Summer 2027<br><sub>4 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/ec1d14c1-0e0d-4df2-9236-d821c8cd618c?from=github-business) |
@@ -345,10 +347,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Sales & Business Development
 
-<sub>42 open roles</sub>
+<sub>43 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Mackenzie Investments** | Sales Enablement Department, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/150f506b-21bb-4856-b286-199eb655dd3d?from=github-business) |
 | **Coldwell Banker** | Real Estate Agent, Intern | Ontario | — | Dec 13 | [Apply ↗](https://coawp.com/go/3037fae4-471f-47e5-95c3-9de19fa9cc82?from=github-business) |
 | **Mackenzie Investments** | Distribution – Strategic Partnerships, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/73f5d4f8-c128-4eff-9165-63c57e951c18?from=github-business) |
 | **RBC** | Insurance Sales Support, Intern | Mississauga, ON<br>Vancouver, BC | Summer 2027<br><sub>4 or 16 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/f9ed5128-c8cf-471a-bf33-032cb78167d6?from=github-business) |
