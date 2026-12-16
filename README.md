@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**387 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**390 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 27 | 4 |
-| [Business Operations](#business-operations) | 218 | 60 |
-| [Marketing & Communications](#marketing--communications) | 52 | 6 |
+| [Business Operations](#business-operations) | 219 | 60 |
+| [Marketing & Communications](#marketing--communications) | 54 | 8 |
 | [Sales & Business Development](#sales--business-development) | 43 | 4 |
 | [Human Resources](#human-resources) | 47 | 9 |
 
@@ -59,7 +59,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>218 open roles</sub>
+<sub>219 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -269,6 +269,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Bombardier** | Contracts & Legal Services, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Sep 27 | [Apply ↗](https://coawp.com/go/007725f6-befb-435a-9a4c-7c3adbf06d3d?from=github-business) |
 | ↳ | Contracts and Legal Services, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Sep 27 | [Apply ↗](https://coawp.com/go/0ed759f1-1656-44a0-b82f-6276771090bd?from=github-business) |
 | **Parrish & Heimbecker** | Information Technology, Intern | Winnipeg, MB<br>Cambridge, ON | 4 months | Sep 25 | [Apply ↗](https://coawp.com/go/38708a2b-8014-4ab0-85a3-9a08a7051b1f?from=github-business) |
+| **P&G** | Product Supply, Co-op | Canada | Summer 2027<br><sub>4 months</sub> | Sep 24 | [Apply ↗](https://coawp.com/go/3c8b360b-f916-4495-bfe0-99e299c45ceb?from=github-business) |
 | **Expresco Foods** | Production Planning & Import, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Sep 24 | [Apply ↗](https://coawp.com/go/fa92d47e-7686-4346-943b-f59bc701568f?from=github-business) |
 | **Parrish & Heimbecker** | Operations, Intern | Manitoba | 4 months | Sep 23 | [Apply ↗](https://coawp.com/go/129f4bda-519e-48cf-9803-ac9af96cae14?from=github-business) |
 | **Fleetway** | Forestry Operations, Intern | Saint-Léonard, NB | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/d5ae7306-262a-449d-ab89-332b4eb5dff7?from=github-business) |
@@ -286,10 +287,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>52 open roles</sub>
+<sub>54 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Mackenzie Investments** | Marketing, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/37cb7a37-9998-4514-bea5-5fa57e5066fb?from=github-business) |
+| **RBC** | CLAO Communications & Engagement Coordinator, Intern | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/76405d11-c730-418c-a812-5a7d235844c5?from=github-business) |
 | **Skyline Group of Companies** | Marketing Assistant, Intern | Guelph, ON | — | Dec 14 | [Apply ↗](https://coawp.com/go/60770bda-666b-49f5-859d-ca8b3f193830?from=github-business) |
 | **Hydro Ottawa** | Customer Experience and Communications, Intern | Ottawa, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/b73b99c1-ce2a-4daa-b938-6de77f1c811b?from=github-business) |
 | **Scotiabank** | Marketing & Communications – Canadian Banking, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/e6770c5e-7c93-439e-b647-795c8e39c9a0?from=github-business) |
