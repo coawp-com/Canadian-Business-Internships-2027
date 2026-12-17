@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**403 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**406 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,9 +15,9 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 27 | 3 |
 | [Business Operations](#business-operations) | 230 | 45 |
-| [Marketing & Communications](#marketing--communications) | 57 | 11 |
+| [Marketing & Communications](#marketing--communications) | 59 | 13 |
 | [Sales & Business Development](#sales--business-development) | 43 | 4 |
-| [Human Resources](#human-resources) | 46 | 8 |
+| [Human Resources](#human-resources) | 47 | 9 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
@@ -298,11 +298,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>57 open roles</sub>
+<sub>59 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CDPQ** | Marketing Communications, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/4727b3e7-ca8a-4609-9a0f-8e37d0ebb13a?from=github-business) |
 | **CN** | Corporate Communications, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/8ecd92fd-924f-4b19-bab0-1febf5f8a197?from=github-business) |
+| **CPP Investments** | Public Affairs & Communications, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/3d58e380-87ad-47fc-9733-328b263cb812?from=github-business) |
 | **Mackenzie Investments** | Marketing, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/37cb7a37-9998-4514-bea5-5fa57e5066fb?from=github-business) |
 | **Town of Lakeshore** | Communications, Co-op | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/0e1e5241-0ab7-4834-a526-b3ff708ecdda?from=github-business) |
 | **CDPQ** | Stagiaire, Relations d’affaires Québec (dès mai 2027) | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/5bfe8513-4714-49e9-a0c2-94cf84307684?from=github-business) |
@@ -416,10 +418,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Human Resources
 
-<sub>46 open roles</sub>
+<sub>47 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CDPQ** | Talent and Culture, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer, Fall 2027<br><sub>6 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/c3316dae-bc44-4274-a53c-9ad29edb664b?from=github-business) |
 | **ACCES Employment** | Corporate Engagement, Intern | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/32939ef5-0ed0-4069-a7ee-275243aec484?from=github-business) |
 | **CDPQ** | Total Compensation, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/d24e9122-c577-4e25-83e0-ad4937c11423?from=github-business) |
 | **RBC** | HR – Benefits Delivery, Intern | Mississauga, ON | Summer 2027<br><sub>4 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/6b53d5d5-2899-411a-b6a9-f8f0811c6d76?from=github-business) |
