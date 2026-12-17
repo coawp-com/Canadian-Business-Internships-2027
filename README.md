@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**400 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**401 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 27 | 4 |
+| [Consulting & Strategy](#consulting--strategy) | 28 | 5 |
 | [Business Operations](#business-operations) | 227 | 61 |
 | [Marketing & Communications](#marketing--communications) | 57 | 10 |
 | [Sales & Business Development](#sales--business-development) | 42 | 3 |
@@ -23,10 +23,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>27 open roles</sub>
+<sub>28 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Isaac Operations** | Operations Consultant, Intern | Canada | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/bf37ec12-911b-4e90-b9b3-85c7ea624321?from=github-business) |
 | **Scotiabank** | Canadian Banking – Strategy and Projects, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/7c479f85-b302-4a40-9f2d-939e8b35a8b4?from=github-business) |
 | **Canada Rocket Company** | Strategy & Operations MBA, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/96ab28b1-52a8-4a46-bfec-d4b724f9e88e?from=github-business) |
 | **PwC** | Consulting, Intern | Canada<br>Québec, QC<br><sub>+5 more</sub> | Summer 2028<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/a9ea93f8-f0ed-4a1f-b039-fc91ceb66ca3?from=github-business) |
