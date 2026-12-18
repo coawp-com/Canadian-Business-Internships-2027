@@ -2,9 +2,9 @@
 
 # Canadian Business Internships 2027
 
-**427 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**428 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 6, 8 or 12 months long.
+Top cities: Toronto, Montréal, Dorval, Vancouver and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 6, 8 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 29 | 5 |
-| [Business Operations](#business-operations) | 241 | 55 |
+| [Business Operations](#business-operations) | 242 | 56 |
 | [Marketing & Communications](#marketing--communications) | 61 | 14 |
 | [Sales & Business Development](#sales--business-development) | 43 | 6 |
 | [Human Resources](#human-resources) | 53 | 15 |
@@ -61,7 +61,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>241 open roles</sub>
+<sub>242 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -79,6 +79,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Trans Mountain** | External Relations, Intern | Burnaby, BC | — | Dec 16 | [Apply ↗](https://coawp.com/go/d199009a-3aaf-4ea8-891c-5e1a1946fb81?from=github-business) |
 | ↳ | Operations Summer Student | Burnaby, BC | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/fa7bc9aa-27d1-410e-ae4b-54d44d0ffac4?from=github-business) |
 | ↳ | Operations, Summer Student | Kamloops, BC | — | Dec 16 | [Apply ↗](https://coawp.com/go/18a09b53-a1f7-402a-b8c8-456af915072b?from=github-business) |
+| ↳ | Supply Chain Management, Intern | Calgary, AB | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/694734d1-9bc3-4043-89e8-1febedd997cd?from=github-business) |
 | ↳ | Warehouse, Intern | Kamloops, BC | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/9a07306e-f0bb-4f96-b924-2a1fdd6eee4b?from=github-business) |
 | **BGIS** | Mailroom and Facilities, Intern | Markham, ON | — | Dec 16 | [Apply ↗](https://coawp.com/go/6fa2655b-dae9-49e4-9c41-785830bedeb2?from=github-business) |
 | **Pharmascience** | S&OP Process, Intern | Montréal, QC | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/af6048ed-d271-4b1a-8aa0-8a84a7176f20?from=github-business) |
