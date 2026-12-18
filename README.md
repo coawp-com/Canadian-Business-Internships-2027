@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**428 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**432 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 29 | 5 |
-| [Business Operations](#business-operations) | 242 | 56 |
-| [Marketing & Communications](#marketing--communications) | 61 | 14 |
+| [Business Operations](#business-operations) | 245 | 59 |
+| [Marketing & Communications](#marketing--communications) | 62 | 15 |
 | [Sales & Business Development](#sales--business-development) | 43 | 6 |
 | [Human Resources](#human-resources) | 53 | 15 |
 
@@ -61,10 +61,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>242 open roles</sub>
+<sub>245 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **County of Essex** | Maintenance Summer Student | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/e820230e-7d98-4ba2-b9de-404b3e738bc6?from=github-business) |
+| ↳ | Records Management, Intern | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/651739f1-f3b8-4f95-8dca-42c32a896c32?from=github-business) |
+| ↳ | Summer Student – Community Services | Essex, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/a96689a3-c248-4f42-84fc-c0ed8e3836ad?from=github-business) |
 | **Fever** | Candlelight Production, Intern | Vancouver, BC | 6 months | Dec 17 | [Apply ↗](https://coawp.com/go/2a38d5e8-3369-438a-8c31-8379ed439fbe?from=github-business) |
 | ↳ | Candlelight, Intern | Vancouver, BC | 6 months | Dec 17 | [Apply ↗](https://coawp.com/go/2e7f85c3-c4db-4ae3-9482-995ac4f18cca?from=github-business) |
 | **Town of Bracebridge** | Septic Re-Inspection Program, Student | Bracebridge, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/4c4646a7-6721-4691-8a37-b408ccb1b5a0?from=github-business) |
@@ -312,10 +315,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>61 open roles</sub>
+<sub>62 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **County of Middlesex** | Tourism, Intern | London, ON | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/9c6b553f-aab8-4ac7-824d-fbb3296f8631?from=github-business) |
 | **Desjardins** | Agent – Public Affairs and Public Relations, Student<br><sub>Requires French</sub> | Lévis, QC | 6 months | Dec 16 | [Apply ↗](https://coawp.com/go/95335616-615a-41e8-b2ff-5e221038384c?from=github-business) |
 | **Trans Mountain** | Summer Student – External Relations | Burnaby, BC | — | Dec 16 | [Apply ↗](https://coawp.com/go/da6eb4e5-1f34-4fdf-a9ff-fc0d543de627?from=github-business) |
 | **CDPQ** | Marketing Communications, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/4727b3e7-ca8a-4609-9a0f-8e37d0ebb13a?from=github-business) |
