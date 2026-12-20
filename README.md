@@ -13,11 +13,11 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 30 | 6 |
-| [Business Operations](#business-operations) | 248 | 68 |
-| [Marketing & Communications](#marketing--communications) | 62 | 15 |
-| [Sales & Business Development](#sales--business-development) | 40 | 8 |
-| [Human Resources](#human-resources) | 56 | 18 |
+| [Consulting & Strategy](#consulting--strategy) | 30 | 4 |
+| [Business Operations](#business-operations) | 248 | 55 |
+| [Marketing & Communications](#marketing--communications) | 62 | 11 |
+| [Sales & Business Development](#sales--business-development) | 40 | 7 |
+| [Human Resources](#human-resources) | 56 | 15 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
