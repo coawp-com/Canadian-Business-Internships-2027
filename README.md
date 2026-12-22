@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-**442 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**443 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -17,7 +17,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Business Operations](#business-operations) | 248 | 50 |
 | [Marketing & Communications](#marketing--communications) | 62 | 9 |
 | [Sales & Business Development](#sales--business-development) | 41 | 8 |
-| [Human Resources](#human-resources) | 61 | 15 |
+| [Human Resources](#human-resources) | 62 | 15 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
@@ -440,7 +440,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Human Resources
 
-<sub>61 open roles</sub>
+<sub>62 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -481,7 +481,8 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Johnson Electric** | Human Resources, Co-op | Ancaster, ON | Winter 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/1cf082bb-f8b1-4156-b510-8fb521300e75?from=github-business) |
 | **Norfolk County** | Human Resources Summer Student | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/1f726b7c-bc56-4c95-9b7c-a4b9bedbcd46?from=github-business) |
 | **Alcoa** | Inclusion, Diversity and Equity (IDE), Intern | Quebec | Winter 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/d95d108f-5fc2-4579-a6e6-ac44f2d803c6?from=github-business) |
-| **CN** | People Analytics, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/65137756-c5e3-4c37-a3f0-9c1d81d17a28?from=github-business) |
+| **CN** | HRIS, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/d7415e53-1bea-412b-94b3-7b59d1b4a6d3?from=github-business) |
+| ↳ | People Analytics, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/65137756-c5e3-4c37-a3f0-9c1d81d17a28?from=github-business) |
 | **Elk Valley Resources** | Human Resources, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/fff30f3d-0310-42dd-a0e0-b7fa646417d0?from=github-business) |
 | ↳ | HRIS, Co-op | Vancouver, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/9d7e0f60-611a-43a8-b2ae-3c2c39528e64?from=github-business) |
 | ↳ | Recruitment, Co-op | Sparwood, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/662ac445-5fba-4776-8c5f-81e7d875285e?from=github-business) |
