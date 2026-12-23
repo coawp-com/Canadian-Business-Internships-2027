@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **522 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **521 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -12,11 +12,11 @@ Top cities: Toronto, Montréal, Vancouver, Dorval and Calgary. Terms: Winter, Su
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Techo-Bloc** | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter, Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/dee5be05-463a-4846-a286-2edece6efae7?from=github-business) |
+| ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4607983a-f1a6-4293-b217-bb312cd5352c?from=github-business) |
 | **MongoDB** | Sales, Intern | Toronto, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/669f62db-ed6e-4503-a754-feec83218fa4?from=github-business) |
 | **Chubb** | Distribution Learning, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/d37142b8-3dd9-4990-8932-81e4c0a8fe4e?from=github-business) |
 | ↳ | Policy Holder Services, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3bee24eb-008d-4a16-a039-57cabda37ed5?from=github-business) |
-| **Pharmascience** | Demand Planning, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bcf3ca8d-2ff1-46ee-8a90-37c8fb1739cf?from=github-business) |
-| **GM Financial** | CDN Dealer Services, Co-op | Toronto, ON | — | Dec 22 | [Apply ↗](https://coawp.com/go/a22e2b7d-5e11-4654-90dc-ae0d91489a77?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 45 | 2 |
-| [Business Operations](#business-operations) | 298 | 50 |
+| [Business Operations](#business-operations) | 297 | 50 |
 | [Marketing & Communications](#marketing--communications) | 67 | 11 |
 | [Sales & Business Development](#sales--business-development) | 44 | 10 |
 | [Human Resources](#human-resources) | 68 | 10 |
@@ -87,16 +87,16 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>298 open roles</sub>
+<sub>297 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Techo-Bloc** | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter, Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/dee5be05-463a-4846-a286-2edece6efae7?from=github-business) |
+| ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4607983a-f1a6-4293-b217-bb312cd5352c?from=github-business) |
 | **Chubb** | Distribution Learning, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/d37142b8-3dd9-4990-8932-81e4c0a8fe4e?from=github-business) |
 | ↳ | Policy Holder Services, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3bee24eb-008d-4a16-a039-57cabda37ed5?from=github-business) |
 | **Pharmascience** | Demand Planning, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bcf3ca8d-2ff1-46ee-8a90-37c8fb1739cf?from=github-business) |
 | **GM Financial** | CDN Dealer Services, Co-op | Toronto, ON | — | Dec 22 | [Apply ↗](https://coawp.com/go/a22e2b7d-5e11-4654-90dc-ae0d91489a77?from=github-business) |
-| **Techo-Bloc** | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter, Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/26d9e0b9-ffd5-454d-b5ca-a8ba3b5e4fa8?from=github-business) |
-| ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b01f7fa4-014f-4aa2-825e-e499c43c6447?from=github-business) |
 | **Pharmascience** | Continuous Improvement and Investigations, Intern | Candiac, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b9dce4bc-4b90-4f83-8d1b-6ba972336356?from=github-business) |
 | **Saskatchewan Crop Insurance** | Call Centre, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/cdb3beae-61dc-4c29-9d7b-92a2dea0d6fd?from=github-business) |
 | ↳ | Verifier, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/7ca3c517-583b-49b7-a660-bb924df38c34?from=github-business) |
@@ -351,7 +351,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Quality Analyst, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 7 | [Apply ↗](https://coawp.com/go/c868d3f6-5a47-4651-be1c-ceeb19bc5875?from=github-business) |
 | **Moderna** | Quality Assurance, Intern | Laval, QC<br>Canada | Summer 2027<br><sub>4 months</sub> | Oct 7 | [Apply ↗](https://coawp.com/go/2aea3dbc-0c8f-422b-ae32-2d27ab76f147?from=github-business) |
 | **Bombardier** | Operations, Intern | [Saint-Laurent, QC](https://coawp.com/go/5a0a416e-d1cc-4873-b9f3-efc2d5fa40a3?from=github-business)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=business&company=bombardier&q=%22Operations%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Winter 2027<br><sub>4 months</sub> | Oct 1 | [Apply ↗](https://coawp.com/go/5a0a416e-d1cc-4873-b9f3-efc2d5fa40a3?from=github-business) |
-| **Wenco International Mining Systems** | Product Delivery Assistant, Co-op | Richmond, BC | Winter 2027<br><sub>4 months</sub> | Oct 1 | [Apply ↗](https://coawp.com/go/71ac3840-2daa-4aed-805f-a6f0c8c01abd?from=github-business) |
 | **EMS-Tech** | Business Admin (Office Admin), Co-op | Belleville, ON | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/7b22c773-7971-4304-a61a-3badc96fd2be?from=github-business) |
 | **Lyft** | Business Systems Engineer – Finance Technology, Intern | Toronto, ON | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/5301879d-cc6a-45d7-a791-237125884d0f?from=github-business) |
 | **Bombardier** | Contracts & Legal Services, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Sep 27 | [Apply ↗](https://coawp.com/go/007725f6-befb-435a-9a4c-7c3adbf06d3d?from=github-business) |
