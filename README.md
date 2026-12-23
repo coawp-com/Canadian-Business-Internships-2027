@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **521 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **520 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 83 added in the past 7 days</sub>
+<sub>The newest 5 of 82 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 45 | 2 |
-| [Business Operations](#business-operations) | 297 | 50 |
+| [Business Operations](#business-operations) | 296 | 49 |
 | [Marketing & Communications](#marketing--communications) | 67 | 11 |
 | [Sales & Business Development](#sales--business-development) | 44 | 10 |
 | [Human Resources](#human-resources) | 68 | 10 |
@@ -87,7 +87,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>297 open roles</sub>
+<sub>296 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -97,8 +97,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Chubb** | Distribution Learning, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/d37142b8-3dd9-4990-8932-81e4c0a8fe4e?from=github-business) |
 | ↳ | Policy Holder Services, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3bee24eb-008d-4a16-a039-57cabda37ed5?from=github-business) |
 | **Pharmascience** | Demand Planning, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bcf3ca8d-2ff1-46ee-8a90-37c8fb1739cf?from=github-business) |
-| **GM Financial** | CDN Dealer Services, Co-op | Toronto, ON | — | Dec 22 | [Apply ↗](https://coawp.com/go/a22e2b7d-5e11-4654-90dc-ae0d91489a77?from=github-business) |
-| **Pharmascience** | Continuous Improvement and Investigations, Intern | Candiac, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b9dce4bc-4b90-4f83-8d1b-6ba972336356?from=github-business) |
+| ↳ | Continuous Improvement and Investigations, Intern | Candiac, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b9dce4bc-4b90-4f83-8d1b-6ba972336356?from=github-business) |
 | **Saskatchewan Crop Insurance** | Call Centre, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/cdb3beae-61dc-4c29-9d7b-92a2dea0d6fd?from=github-business) |
 | ↳ | Verifier, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/7ca3c517-583b-49b7-a660-bb924df38c34?from=github-business) |
 | ↳ | EN Verifier, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/dc97b94c-3580-42a0-804e-cc8a66f958ef?from=github-business) |
