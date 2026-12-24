@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **520 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **518 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 45 | 2 |
-| [Business Operations](#business-operations) | 296 | 49 |
+| [Business Operations](#business-operations) | 294 | 49 |
 | [Marketing & Communications](#marketing--communications) | 67 | 11 |
 | [Sales & Business Development](#sales--business-development) | 44 | 10 |
 | [Human Resources](#human-resources) | 68 | 10 |
@@ -87,7 +87,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>296 open roles</sub>
+<sub>294 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -342,8 +342,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **L3Harris** | Logistics, Co-op | Waterdown, ON | Summer 2027<br><sub>12 or 16 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/cdc283e3-6523-4aea-b23d-25c72d9fd36d?from=github-business) |
 | ↳ | Production Planning, Co-op | Waterdown, ON | Fall 2027<br><sub>16 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/942ca38b-fc3a-4fce-b7ef-2545b3879bf2?from=github-business) |
 | ↳ | Quality Systems, Co-op | Waterdown, ON | 16 months | Oct 9 | [Apply ↗](https://coawp.com/go/6bf51219-3e7a-4794-9124-0bd8a9067402?from=github-business) |
-| **Bombardier** | Continuous Improvement, Intern<br><sub>Requires French</sub> | [Dorval, QC](https://coawp.com/go/167375f4-fea2-473a-9eef-c686f0eb4918?from=github-business)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=business&company=bombardier&q=%22Continuous%20Improvement%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Winter 2027<br><sub>8 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/167375f4-fea2-473a-9eef-c686f0eb4918?from=github-business) |
-| ↳ | Logistics, Intern<br><sub>Requires French</sub> | [Dorval, QC](https://coawp.com/go/3de514e3-781a-4958-9601-bcd111ae880c?from=github-business)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=business&company=bombardier&q=%22Logistics%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Winter 2027<br><sub>12 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/3de514e3-781a-4958-9601-bcd111ae880c?from=github-business) |
+| **Bombardier** | Logistics, Intern<br><sub>Requires French</sub> | [Dorval, QC](https://coawp.com/go/3de514e3-781a-4958-9601-bcd111ae880c?from=github-business)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=business&company=bombardier&q=%22Logistics%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Winter 2027<br><sub>12 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/3de514e3-781a-4958-9601-bcd111ae880c?from=github-business) |
 | ↳ | Supply Chain – Systems, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/ccdfd508-545b-48d4-9038-181ff442463b?from=github-business) |
 | ↳ | Supply Chain (Systems), Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>4 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/34f247cd-3f16-44f4-b6a6-c0a9ac1d8b5d?from=github-business) |
 | ↳ | Quality Analyst, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 7 | [Apply ↗](https://coawp.com/go/c868d3f6-5a47-4651-be1c-ceeb19bc5875?from=github-business) |
