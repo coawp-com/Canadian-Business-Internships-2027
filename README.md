@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Vancouver, Dorval and Calgary. Terms: Winter, Su
 
 ## New this week
 
-<sub>The newest 5 of 52 added in the past 7 days</sub>
+<sub>The newest 6 of 53 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Cintas** | Intern | [London, ON](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business)<br>[Mississauga, ON](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business) | — | Dec 23 | [Apply ↗](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business) |
 | **Techo-Bloc** | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter, Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/dee5be05-463a-4846-a286-2edece6efae7?from=github-business) |
 | ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4607983a-f1a6-4293-b217-bb312cd5352c?from=github-business) |
 | **XTL Transport** | Planificateur Logistique – Transporteur, Intern | Vaudreuil-Dorion, QC | — | Dec 22 | [Apply ↗](https://coawp.com/go/0974783d-56f7-4e39-bd80-f2ae311efec7?from=github-business) |
 | **MongoDB** | Sales, Intern | Toronto, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/669f62db-ed6e-4503-a754-feec83218fa4?from=github-business) |
-| **Chubb** | Distribution Learning, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/d37142b8-3dd9-4990-8932-81e4c0a8fe4e?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 45 | 1 |
-| [Business Operations](#business-operations) | 294 | 27 |
+| [Business Operations](#business-operations) | 294 | 28 |
 | [Marketing & Communications](#marketing--communications) | 67 | 10 |
 | [Sales & Business Development](#sales--business-development) | 44 | 9 |
 | [Human Resources](#human-resources) | 68 | 5 |
@@ -91,6 +91,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Cintas** | Intern | [London, ON](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business)<br>[Mississauga, ON](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business)<br>[Montréal, QC](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business) | — | Dec 23 | [Apply ↗](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business) |
 | **Techo-Bloc** | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter, Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/dee5be05-463a-4846-a286-2edece6efae7?from=github-business) |
 | ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4607983a-f1a6-4293-b217-bb312cd5352c?from=github-business) |
 | **XTL Transport** | Planificateur Logistique – Transporteur, Intern | Vaudreuil-Dorion, QC | — | Dec 22 | [Apply ↗](https://coawp.com/go/0974783d-56f7-4e39-bd80-f2ae311efec7?from=github-business) |
@@ -116,7 +117,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **OPG** | Business Administration, Co-op | Kincardine, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/064d04b2-79f3-4ee7-9ca5-c020ed9e7f69?from=github-business) |
 | **Town of Milton** | Operations – Horticulture, Intern | Milton, ON | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/6f032438-4eaa-4c00-b4cb-822fdf68ec6c?from=github-business) |
 | ↳ | Operations – Parks, Intern | Milton, ON | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/7a27bc71-ff8d-4e8d-b7a1-9a2e0b8418cf?from=github-business) |
-| **Cintas** | Intern | [Mississauga, ON](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business)<br>[Montréal, QC](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business)<br>[London, ON](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business) | — | Dec 18 | [Apply ↗](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business) |
 | **BGIS** | Workplace Advisory, Intern | Markham, ON<br>Toronto, ON<br><sub>+1 more</sub> | — | Dec 18 | [Apply ↗](https://coawp.com/go/0e29862d-3a14-45c4-b287-9d696fd2bc29?from=github-business) |
 | **CDPQ** | Space Services and Management, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/0ba4c431-65ff-43c9-a053-933165880f41?from=github-business) |
 | **Celestica** | Supplier Quality, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/73ccad0e-5c7b-4e6d-9ceb-30332dccd582?from=github-business) |
