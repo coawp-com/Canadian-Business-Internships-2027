@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **546 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **548 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Calgary. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 6 of 75 added in the past 7 days</sub>
+<sub>The newest 6 of 77 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 48 | 2 |
-| [Business Operations](#business-operations) | 310 | 43 |
+| [Business Operations](#business-operations) | 312 | 45 |
 | [Marketing & Communications](#marketing--communications) | 72 | 15 |
 | [Sales & Business Development](#sales--business-development) | 45 | 7 |
 | [Human Resources](#human-resources) | 71 | 8 |
@@ -90,7 +90,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>310 open roles</sub>
+<sub>312 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -99,7 +99,8 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **County of Brant** | Administrative Assistant – Development Services, Intern | Paris, ON | 9 months | Dec 23 | [Apply ↗](https://coawp.com/go/016b18ff-71b5-4d8a-b770-d36af61d34e7?from=github-business) |
 | **Pharmascience** | Operations Planning – Supply Chain, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/b98ee7b2-a203-4f0b-8e23-7dda82dab832?from=github-business) |
 | **Federated Co-op Retail** | Ag Clerk, Student | Saskatchewan | — | Dec 23 | [Apply ↗](https://coawp.com/go/d800a395-a18d-4705-8820-96f257c4278a?from=github-business) |
-| **Pharmascience** | Direct Purchasing Coordinator, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/5427d8ae-9e2f-45e1-8c45-ad85d5c2bd9d?from=github-business) |
+| **Pharmascience** | Professional Services – Leaders of Tomorrow, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/7255964e-6c17-4936-b7f9-c7639be27b2c?from=github-business) |
+| ↳ | Direct Purchasing Coordinator, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/5427d8ae-9e2f-45e1-8c45-ad85d5c2bd9d?from=github-business) |
 | **Fleetway** | Logistics, Intern | Dieppe, NB | Winter 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/f22e5218-2e2c-4fc1-a883-d4289a23318b?from=github-business) |
 | **J.D. Irving** | Logistics, Intern | Dieppe, NB | Winter 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/7f4207cb-4a79-4bbf-88bc-09cbb1791415?from=github-business) |
 | **Fleetway** | Warehousing, Intern | Dieppe, NB | Winter 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/5297a9e4-88dd-44d8-99d9-0e56269780d9?from=github-business) |
@@ -110,6 +111,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Data Management – Operations, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4607983a-f1a6-4293-b217-bb312cd5352c?from=github-business) |
 | **PCL Construction** | Administrative, Intern | Alberta | Summer 2027<br><sub>4 or 8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/ceeb2be6-6483-4177-bdb6-3d56edd1f6ac?from=github-business) |
 | ↳ | Construction Engineering, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/7ac9d502-82c4-48a8-b64d-9c1e7378a9fe?from=github-business) |
+| ↳ | Materials, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/7f2acfb4-94b0-433e-b361-608b6ba9dade?from=github-business) |
 | ↳ | Nuclear Engineering, Intern | Edmonton, AB | Summer 2027<br><sub>4 or 8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/6baf2d5f-2b27-4d7d-9958-35e2e5bae37c?from=github-business) |
 | **XTL Transport** | Planificateur Logistique – Transporteur, Intern | Vaudreuil-Dorion, QC | — | Dec 22 | [Apply ↗](https://coawp.com/go/0974783d-56f7-4e39-bd80-f2ae311efec7?from=github-business) |
 | **Cummins** | Svc, Student | Fort McMurray, AB<br><sub>Hybrid</sub> | — | Dec 22 | [Apply ↗](https://coawp.com/go/94f916fe-89f4-4edc-bfba-5836e389d611?from=github-business) |
@@ -183,7 +185,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Wealth Management Administrative Assistant, Intern | Vancouver, BC | 4 months | Dec 15 | [Apply ↗](https://coawp.com/go/8ebef4af-fade-4794-ab2d-c57d05aa887f?from=github-business) |
 | **Elk Valley Resources** | Supply Chain Management, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/1669517f-5fda-4a45-8b54-934ca712bd4d?from=github-business) |
 | **Municipality of Chatham-Kent** | Clerical Assistant – Senior Services, Student | Chatham, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/e2c0e20f-bd42-4b0c-8ed4-6fc79c220a51?from=github-business) |
-| **Regina Public Library** | Junior Public Service Clerk, Student | Regina, SK | Winter 2027<br><sub>6 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/ae14a1c1-830c-4dcc-811e-fd07fcbf6292?from=github-business) |
 | **City of Thunder Bay** | Administrative Support Worker – EMS, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/eb776dab-3ed1-41de-b35a-389d309bb81f?from=github-business) |
 | ↳ | Clerical Support Worker, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/99ea56e9-e38f-4bff-97d2-6f851c618d46?from=github-business) |
 | ↳ | Clerk – Clubhouse, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/3368c35c-8adb-40ee-8f49-7d632e5f91a5?from=github-business) |
@@ -245,6 +246,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Records Assistant, Intern | Tillsonburg, ON | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/6096fc68-4a19-43d3-9834-cf90cdc49b63?from=github-business) |
 | **CAPREIT** | Development, Intern | Toronto, ON | 6 months | Dec 9 | [Apply ↗](https://coawp.com/go/257d7067-a387-4768-9634-f73ded96a384?from=github-business) |
 | **PepsiCo** | Supply Chain, Co-op | Ottawa, ON | Winter 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/e82757ef-a45b-4f68-b2cf-3a77a7cc552b?from=github-business) |
+| **Arch Insurance** | Claims, Intern | Toronto, ON | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/f7ad92cd-63cf-4941-953d-a7aafa9b3c52?from=github-business) |
 | **Cargill** | Crop Inputs Summer Student | [Alberta](https://coawp.com/go/ca6339da-13c5-4939-91d4-359b9946ea56?from=github-business)<br>[Camrose, AB](https://coawp.com/go/c97627a7-9461-468a-a532-7fec20a73d92?from=github-business) | — | Dec 8 | [Apply ↗](https://coawp.com/go/ca6339da-13c5-4939-91d4-359b9946ea56?from=github-business) |
 | **Ontario Energy Board** | Adjudicative Projects, Co-op | Toronto, ON | — | Dec 8 | [Apply ↗](https://coawp.com/go/dc499a94-2cbb-42a2-b3d9-09f899faf85f?from=github-business) |
 | ↳ | Records Management, Co-op | Toronto, ON | 8 months | Dec 8 | [Apply ↗](https://coawp.com/go/eddff6c1-dcbf-4806-994f-38318e28dd2c?from=github-business) |
