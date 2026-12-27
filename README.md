@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **491 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **493 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 39 | 2 |
+| [Consulting & Strategy](#consulting--strategy) | 41 | 2 |
 | [Business Operations](#business-operations) | 272 | 44 |
 | [Marketing & Communications](#marketing--communications) | 73 | 13 |
 | [Sales & Business Development](#sales--business-development) | 39 | 5 |
@@ -35,7 +35,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>39 open roles</sub>
+<sub>41 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -47,6 +47,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Isaac Operations** | Operations Consultant, Intern | Canada | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/bf37ec12-911b-4e90-b9b3-85c7ea624321?from=github-business) |
 | **CDPQ** | Global Relations and Regulatory Affairs, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/7c90df9b-e464-4891-a3c8-44a98c9b47b6?from=github-business) |
 | **Deloitte** | Analyst – Corporate Development, Co-op | Toronto, ON | — | Dec 13 | [Apply ↗](https://coawp.com/go/2cdbd551-4e01-49d8-a05f-86e529e7a756?from=github-business) |
+| **RBC** | Strategy Analyst – Commercial Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/6a7aeec2-231a-4c48-b3a8-7a29f8aebd05?from=github-business) |
 | **Scotiabank** | Canadian Banking – Strategy and Projects, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/7c479f85-b302-4a40-9f2d-939e8b35a8b4?from=github-business) |
 | **Canada Rocket Company** | Strategy & Operations MBA, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/96ab28b1-52a8-4a46-bfec-d4b724f9e88e?from=github-business) |
 | **PwC** | Consulting, Intern | Canada<br>Québec, QC<br><sub>+5 more</sub> | Summer 2028<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/a9ea93f8-f0ed-4a1f-b039-fc91ceb66ca3?from=github-business) |
@@ -58,6 +59,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Analyst – Valuation & Modeling, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/d7afc1d1-1d35-4b9b-a742-be3a12a0b26f?from=github-business) |
 | ↳ | Analyst – Valuations and Modelling, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/dd2b304e-ca90-4162-8702-0ea64ad7ce71?from=github-business) |
 | ↳ | ETP – Finance Trans, SCNO, ServiceNow, Tech Strategy, Co-op | Toronto, ON | — | Dec 9 | [Apply ↗](https://coawp.com/go/3cb34019-a11a-414a-807f-221be1a99140?from=github-business) |
+| ↳ | Finance Transformation, ServiceNow, Technology Strategy, Co-op | Toronto, ON | — | Dec 9 | [Apply ↗](https://coawp.com/go/f0dd458b-8f90-4254-8020-eadc183e4812?from=github-business) |
 | ↳ | Tech & Transformation – Human Capital, Co-op | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/bbcbec27-f766-4d60-8201-e3036c7cc3c1?from=github-business) |
 | ↳ | Tech & Transformation – Op, Industry & Domain Sol, Co-op | Toronto, ON | — | Dec 9 | [Apply ↗](https://coawp.com/go/13314c38-1aec-40af-ac2a-1e282e1901fa?from=github-business) |
 | ↳ | Technology and Transformation – Human Capital, Intern | Toronto, ON | — | Dec 9 | [Apply ↗](https://coawp.com/go/af00320c-f2fc-4f7c-b68c-1120817be389?from=github-business) |
