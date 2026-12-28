@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter
 
 ## New this week
 
-<sub>The newest 6 of 52 added in the past 7 days</sub>
+<sub>The newest 5 of 53 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Tenaris** | Communications, Intern | Sault Ste. Marie, ON | — | Dec 27 | [Apply ↗](https://coawp.com/go/2219b3bb-a40b-4874-ae4a-1c43975ab56c?from=github-business) |
 | **Celestica** | Planning Associate, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/c97d450f-3b2c-4bad-ac26-b20053e9b0ea?from=github-business) |
 | ↳ | Material Pricing and Product Data, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/00c54ca1-b25e-4fa9-8948-1131c076d531?from=github-business) |
 | ↳ | Process and Applications – SCM, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/e427ca66-eac7-4e69-a865-ea0d06d4bee2?from=github-business) |
 | **QSL** | Human Resources, Intern | Québec, QC | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/1d0e54d3-0a97-46bb-a82f-48922097eda0?from=github-business) |
-| **ANDRITZ** | Procurement, Intern<br><sub>Requires French</sub> | [Pointe-Claire, QC](https://coawp.com/go/7ee6e471-5895-4565-97c9-ec636183511c?from=github-business)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=business&company=andritz&q=%22Procurement%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/7ee6e471-5895-4565-97c9-ec636183511c?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 41 | 1 |
 | [Business Operations](#business-operations) | 275 | 35 |
-| [Marketing & Communications](#marketing--communications) | 82 | 10 |
+| [Marketing & Communications](#marketing--communications) | 82 | 11 |
 | [Sales & Business Development](#sales--business-development) | 40 | 2 |
 | [Human Resources](#human-resources) | 68 | 4 |
 
@@ -358,6 +358,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Tenaris** | Communications, Intern | Sault Ste. Marie, ON | — | Dec 27 | [Apply ↗](https://coawp.com/go/2219b3bb-a40b-4874-ae4a-1c43975ab56c?from=github-business) |
 | **PCL Construction** | Marketing, Intern | Richmond, BC | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1b6e2134-346b-481c-aa15-2c2c15b421f2?from=github-business) |
 | **Sun Life** | Product and Channel Marketing, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1f306e6d-3a80-4a85-b049-7669a914983a?from=github-business) |
 | **Pharmascience** | Communications – Leaders of Tomorrow, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/650f5905-a4b9-4b9e-a459-9d80814a6356?from=github-business) |
@@ -418,7 +419,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Bruce Power** | Communications Development, Intern | Canada | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/50498ddd-2588-4e03-b78e-a36ac52f7fd5?from=github-business) |
 | **Norfolk County** | Corporate Communications Summer Student | Simcoe, ON | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/69585fb6-9ff1-47f0-8399-c6cc4d489550?from=github-business) |
 | **SOTI** | Field & Channel Marketing, Intern | Mississauga, ON | Winter 2027<br><sub>12 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/228861d2-a59c-4bad-ad8b-1eda15d0910d?from=github-business) |
-| **Tenaris** | Communications, Intern | Sault Ste. Marie, ON | — | Nov 28 | [Apply ↗](https://coawp.com/go/2219b3bb-a40b-4874-ae4a-1c43975ab56c?from=github-business) |
 | **Kensington Tours** | Social Impact, Intern | Toronto, ON | — | Nov 23 | [Apply ↗](https://coawp.com/go/2033733e-5bc5-4c7e-acf7-f8ab77d1a8bf?from=github-business) |
 | **Fleetway** | Communications, Intern | Saint John, NB | Summer 2027<br><sub>4 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/0b5fdfd7-f021-4096-823a-8d69e08ec0e0?from=github-business) |
 | **J.D. Irving** | Communications, Intern | Saint John, NB | Summer 2027<br><sub>4 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/f18ebf31-dc32-4d32-bf3d-cccdf9287db9?from=github-business) |
