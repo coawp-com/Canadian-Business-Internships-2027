@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **493 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **496 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 41 | 2 |
-| [Business Operations](#business-operations) | 272 | 45 |
+| [Business Operations](#business-operations) | 275 | 45 |
 | [Marketing & Communications](#marketing--communications) | 73 | 13 |
 | [Sales & Business Development](#sales--business-development) | 39 | 5 |
 | [Human Resources](#human-resources) | 68 | 5 |
@@ -84,7 +84,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>272 open roles</sub>
+<sub>275 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -134,6 +134,9 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Client Solutions, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/b33710ce-db22-4e39-8d1d-bf293779c414?from=github-business) |
 | **Celestica** | Global Real Estate and Facilities, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/cf3733b6-803b-493a-899c-dd65bca2e410?from=github-business) |
 | **OPG** | Business Administration, Co-op | Kincardine, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/064d04b2-79f3-4ee7-9ca5-c020ed9e7f69?from=github-business) |
+| **RBC** | Operations Associate – Technology & Operations, Intern | Toronto, ON<br>Vancouver, BC | Summer 2027<br><sub>8 or 12 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/1f92a4d0-bc56-4041-b326-6ca151625348?from=github-business) |
+| ↳ | Operations Associate, Intern | Toronto, ON<br>Vancouver, BC<br><sub>+1 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/15bbbfb3-fb19-4822-b8db-2915e4305669?from=github-business) |
+| ↳ | Process Engineering Analyst, Intern | Toronto, ON | Summer 2027<br><sub>12 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/43391248-016e-4189-a326-263e4fcf9d25?from=github-business) |
 | **Town of Milton** | Operations – Horticulture, Intern | Milton, ON | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/6f032438-4eaa-4c00-b4cb-822fdf68ec6c?from=github-business) |
 | ↳ | Operations – Parks, Intern | Milton, ON | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/7a27bc71-ff8d-4e8d-b7a1-9a2e0b8418cf?from=github-business) |
 | **BGIS** | Workplace Advisory, Intern | Markham, ON<br>Toronto, ON<br><sub>+1 more</sub> | — | Dec 18 | [Apply ↗](https://coawp.com/go/0e29862d-3a14-45c4-b287-9d696fd2bc29?from=github-business) |
