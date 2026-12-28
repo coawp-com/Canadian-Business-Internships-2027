@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **495 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **504 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Toronto, Montréal, Dorval, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 6 of 51 added in the past 7 days</sub>
+<sub>The newest 6 of 52 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 41 | 1 |
 | [Business Operations](#business-operations) | 274 | 35 |
-| [Marketing & Communications](#marketing--communications) | 73 | 9 |
+| [Marketing & Communications](#marketing--communications) | 82 | 10 |
 | [Sales & Business Development](#sales--business-development) | 39 | 2 |
 | [Human Resources](#human-resources) | 68 | 4 |
 
@@ -353,7 +353,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>73 open roles</sub>
+<sub>82 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -364,6 +364,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Techo-Bloc** | Digital Marketing and Communications, Intern | Saint-Hubert, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/eea28c8e-4f24-4172-b29a-c1642872637a?from=github-business) |
 | ↳ | Digital Marketing and Communications, Intern | Saint-Hubert, QC | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/f614a59c-9df9-4bf5-8e99-f22f54f0ea03?from=github-business) |
 | **PCL Construction** | Marketing, Intern | Winnipeg, MB | Summer 2027<br><sub>4 or 8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/0c10e4c3-650a-491f-9ac0-905466e6c514?from=github-business) |
+| **Stanley Black & Decker** | Field Marketing Coordinator, Intern<br><sub>Requires French</sub> | Ottawa, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3c969b4b-970b-4255-b65d-57820552067b?from=github-business) |
 | **Pharmascience** | Marketing OTC – Leaders de demain, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/3b587737-1d1f-41e5-b932-b0a515fdae99?from=github-business) |
 | **Eldorado Gold Quebec** | Communications, Intern<br><sub>Requires French</sub> | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/4dc6ba65-3613-46cb-a2b8-4fb9662eea8f?from=github-business) |
 | **MaRS Discovery District** | Content, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/42769c8c-b239-48ca-aa76-efff7c68ea79?from=github-business) |
@@ -423,6 +424,9 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Appnovation** | GTM Coordinator, Co-op | Vancouver, BC | 8 months | Nov 19 | [Apply ↗](https://coawp.com/go/798a3864-5512-44db-8ffb-23a8165b3725?from=github-business) |
 | **Canadian Solar** | Technical Writer, Intern | Kitchener, ON<br><sub>Hybrid</sub> | — | Nov 18 | [Apply ↗](https://coawp.com/go/233297da-818d-49af-bbeb-b889746d1131?from=github-business) |
 | **Bunzl Canada** | Digital Content Specialist, Intern<br><sub>Requires French</sub> | Cambridge, ON | Winter 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/19e6394d-5be6-445e-ab58-1e239fea2912?from=github-business) |
+| **Stanley Black & Decker** | Field Marketing Coordinator, Intern | [Saskatoon, SK](https://coawp.com/go/d3769ac3-1cb0-49c9-86e1-cf8dacf419e3?from=github-business)<br>[St. John's, NL](https://coawp.com/go/00995c7e-ae82-4387-9f7e-a7789420ceb1?from=github-business)<br>[Cambridge, ON](https://coawp.com/go/13677c8f-773f-4286-a236-08c8f2bd49aa?from=github-business)<br>[Windsor, ON](https://coawp.com/go/751ec2ca-e654-4b5d-8860-8a5319c8e34d?from=github-business)<br><sub>[+2 more postings](https://coawp.com/?near=6167865&radius=country&field=business&company=stanley-black-and-decker&q=%22Field%20Marketing%20Coordinator%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Summer 2027<br><sub>4 months</sub> | Nov 15 | [Apply ↗](https://coawp.com/go/d3769ac3-1cb0-49c9-86e1-cf8dacf419e3?from=github-business) |
+| ↳ | Field Marketing Coordinator (FMC), Intern | Québec, QC | Summer 2027<br><sub>4 months</sub> | Nov 8 | [Apply ↗](https://coawp.com/go/df1346f6-9540-4ebc-9bbb-1a8a53da07c6?from=github-business) |
+| ↳ | Field Marketing Coordinator, Intern | Nova Scotia<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Nov 8 | [Apply ↗](https://coawp.com/go/0245a3a7-d439-4dd8-a5b0-70e0f698d4b9?from=github-business) |
 | **Explorance** | Content Marketing Specialist, Co-op<br><sub>Requires French</sub> | Montréal, QC | — | Nov 5 | [Apply ↗](https://coawp.com/go/97ad53ad-081e-4992-9660-03fabe832287?from=github-business) |
 | **Reedsy** | Growth Marketing – Discovery, Intern | Canada<br><sub>Remote</sub> | 6 months | Nov 5 | [Apply ↗](https://coawp.com/go/d8a3157c-6ef0-4a67-bf16-e34ba6dc9a08?from=github-business) |
 | **Promutuel Insurance** | Marketing, Student | Lévis, QC<br>St. John's, NL<br><sub>Hybrid, +4 more</sub> | — | Nov 3 | [Apply ↗](https://coawp.com/go/39f67888-36a3-4554-a650-0588066ff931?from=github-business) |
