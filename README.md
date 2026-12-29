@@ -2,21 +2,21 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **517 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **515 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
-Top cities: Toronto, Montréal, Dorval, Vancouver and Saint John. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
+Top cities: Toronto, Montréal, Dorval, Vancouver and Edmonton. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 45 added in the past 7 days</sub>
+<sub>The newest 5 of 43 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-business) |
-| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c1abf9f0-2d48-4654-b359-53915996f1bc?from=github-business) |
-| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/22922ae0-989d-461a-987d-91bf0bb525f7?from=github-business) |
 | **County of Grey** | Human Resources, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/1dd09a38-0be3-4ec8-bb20-b6206fe2115a?from=github-business) |
 | ↳ | Operations – Transportation Services, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/de3a17f1-497a-4230-8b52-8858ba26c36a?from=github-business) |
+| ↳ | POA – Provincial Offences Court, Intern | Owen Sound, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b99d0a06-1534-411b-847d-6d2adfc127ee?from=github-business) |
+| ↳ | Records Management – Clerk's, Intern | Owen Sound, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/273befde-c095-4fdd-b308-e751cbbfb70a?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 41 | 1 |
-| [Business Operations](#business-operations) | 282 | 28 |
+| [Business Operations](#business-operations) | 280 | 26 |
 | [Marketing & Communications](#marketing--communications) | 83 | 8 |
 | [Sales & Business Development](#sales--business-development) | 39 | 0 |
 | [Human Resources](#human-resources) | 72 | 8 |
@@ -84,13 +84,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>282 open roles</sub>
+<sub>280 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-business) |
-| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c1abf9f0-2d48-4654-b359-53915996f1bc?from=github-business) |
-| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/22922ae0-989d-461a-987d-91bf0bb525f7?from=github-business) |
 | **County of Grey** | Operations – Transportation Services, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/de3a17f1-497a-4230-8b52-8858ba26c36a?from=github-business) |
 | ↳ | POA – Provincial Offences Court, Intern | Owen Sound, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b99d0a06-1534-411b-847d-6d2adfc127ee?from=github-business) |
 | ↳ | Records Management – Clerk's, Intern | Owen Sound, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/273befde-c095-4fdd-b308-e751cbbfb70a?from=github-business) |
