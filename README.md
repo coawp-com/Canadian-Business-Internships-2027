@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **537 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **538 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Saint John. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 42 | 1 |
-| [Business Operations](#business-operations) | 298 | 27 |
+| [Business Operations](#business-operations) | 299 | 27 |
 | [Marketing & Communications](#marketing--communications) | 85 | 3 |
 | [Sales & Business Development](#sales--business-development) | 39 | 0 |
 | [Human Resources](#human-resources) | 73 | 6 |
@@ -85,7 +85,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>298 open roles</sub>
+<sub>299 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -148,6 +148,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Pharmascience** | Indirect Purchasing Buyer, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/6c640720-5585-489b-b0bd-e608f5460d96?from=github-business) |
 | **Connor, Clark & Lunn Investment Management** | Client Solutions, Intern | Vancouver, BC | 4 months | Dec 21 | [Apply ↗](https://coawp.com/go/af2bffad-87db-4099-863f-87f41e003c89?from=github-business) |
 | ↳ | Client Solutions, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/b33710ce-db22-4e39-8d1d-bf293779c414?from=github-business) |
+| **Agropur** | Logistics, Student<br><sub>Requires French</sub> | Saint-Hubert, QC | — | Dec 20 | [Apply ↗](https://coawp.com/go/2cd23bc0-395e-4270-868d-15391e437c8f?from=github-business) |
 | **Celestica** | Global Real Estate and Facilities, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/cf3733b6-803b-493a-899c-dd65bca2e410?from=github-business) |
 | **OPG** | Business Administration, Co-op | Kincardine, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/064d04b2-79f3-4ee7-9ca5-c020ed9e7f69?from=github-business) |
 | **RBC** | Operations Associate – Technology & Operations, Intern | Toronto, ON<br>Vancouver, BC | Summer 2027<br><sub>8 or 12 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/1f92a4d0-bc56-4041-b326-6ca151625348?from=github-business) |
