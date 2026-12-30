@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **538 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **538 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Saint John. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 63 added in the past 7 days</sub>
+<sub>The newest 5 of 37 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,11 +25,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 42 | 2 |
-| [Business Operations](#business-operations) | 298 | 44 |
-| [Marketing & Communications](#marketing--communications) | 85 | 9 |
+| [Consulting & Strategy](#consulting--strategy) | 42 | 1 |
+| [Business Operations](#business-operations) | 298 | 27 |
+| [Marketing & Communications](#marketing--communications) | 85 | 3 |
 | [Sales & Business Development](#sales--business-development) | 39 | 0 |
-| [Human Resources](#human-resources) | 74 | 8 |
+| [Human Resources](#human-resources) | 74 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
