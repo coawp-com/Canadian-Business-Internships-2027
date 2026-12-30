@@ -8,7 +8,7 @@ Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter,
 
 ## New this week
 
-<sub>The newest 5 of 46 added in the past 7 days</sub>
+<sub>The newest 5 of 47 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
-| [Business Operations](#business-operations) | 304 | 32 |
+| [Business Operations](#business-operations) | 304 | 33 |
 | [Marketing & Communications](#marketing--communications) | 85 | 4 |
 | [Sales & Business Development](#sales--business-development) | 39 | 0 |
 | [Human Resources](#human-resources) | 73 | 8 |
@@ -95,6 +95,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Fleetway** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4ff0a9ad-65c3-40d1-bcd3-65e9fc2a0976?from=github-business) |
 | **J.D. Irving** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/bcc75d7a-c235-4196-b0b7-9e61ce541179?from=github-business) |
 | **Cintas** | Intern | [Montréal, QC](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business)<br>[London, ON](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business)<br>[Mississauga, ON](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business) | — | Dec 29 | [Apply ↗](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business) |
+| ↳ | Stagiaire | Montréal, QC | — | Dec 29 | [Apply ↗](https://coawp.com/go/f2b37956-e133-485c-be79-9f30c5ab2217?from=github-business) |
 | **Fleetway** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/4927b3f1-44b6-43bd-a558-a109d98974db?from=github-business) |
 | **J.D. Irving** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/aa0644f9-6e26-4322-b020-f3b06ceb02e9?from=github-business) |
 | **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-business) |
@@ -283,7 +284,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Procurement, Co-op | Toronto, ON | 8 months | Dec 1 | [Apply ↗](https://coawp.com/go/19465cea-bf70-485f-a29e-92c16c3cd14b?from=github-business) |
 | **Schaeffler** | Master Planning & Logistics – Aerospace, Co-op | Stratford, ON | Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/01a966b6-e7c8-474c-9d71-5a26a8ffa4b9?from=github-business) |
 | **Bruce Power** | Operations Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/d0db4538-227d-45af-acc6-c809ca369d65?from=github-business) |
-| **Cintas** | Stagiaire | Montréal, QC | — | Nov 30 | [Apply ↗](https://coawp.com/go/f2b37956-e133-485c-be79-9f30c5ab2217?from=github-business) |
 | **Norfolk County** | Building Administrative Summer Student | Simcoe, ON | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/b49982d3-0563-44fd-b21f-b268799b12a2?from=github-business) |
 | ↳ | Finance, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/493118b1-eba6-413e-824f-10d9f01c15a7?from=github-business) |
 | ↳ | Housing and Homelessness Administrative, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/2096b1e0-94f6-4495-975f-2e049e3f6ddc?from=github-business) |
