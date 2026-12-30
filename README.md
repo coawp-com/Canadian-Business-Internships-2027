@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **536 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **539 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Vancouver, Dorval and Saint John. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 37 added in the past 7 days</sub>
+<sub>The newest 5 of 40 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 42 | 1 |
-| [Business Operations](#business-operations) | 299 | 27 |
+| [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
+| [Business Operations](#business-operations) | 301 | 29 |
 | [Marketing & Communications](#marketing--communications) | 85 | 3 |
 | [Sales & Business Development](#sales--business-development) | 39 | 0 |
 | [Human Resources](#human-resources) | 71 | 6 |
@@ -35,11 +35,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>42 open roles</sub>
+<sub>43 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Kinross Gold** | Analyst – Technical Services, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/7b3b26d6-be2b-40d5-8748-768c46c407fc?from=github-business) |
+| **RBC** | Enterprise Strategic Client Group – Sports Advisory, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6d06beba-ebcc-490b-8788-5393ed05ee17?from=github-business) |
 | **Pharmascience** | Change Management – Leaders of Tomorrow, Intern | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/969e60b2-c48a-46c0-807d-beaaefb8d5a7?from=github-business) |
 | **BDO Canada** | Management Consulting, Co-op | Toronto, ON<br>Ottawa, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bdcc3553-86f3-4e44-9b19-921f03d990c6?from=github-business) |
 | **Pharmascience** | Strategy, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/c4866777-ca41-43e8-aabe-7b9728394757?from=github-business) |
@@ -85,7 +86,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>299 open roles</sub>
+<sub>301 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -100,6 +101,8 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **BMO** | Private Wealth Administrative Assistant, Co-op | [Regina, SK](https://coawp.com/go/f7d0a702-bd9f-4fb6-9d1c-b775d2e1d29b?from=github-business)<br>[Kelowna, BC](https://coawp.com/go/2c8ca636-51bc-4e4a-b038-76cf52c6eacd?from=github-business)<br>[Calgary, AB](https://coawp.com/go/eee73333-2db8-44de-973e-6a7f34c00888?from=github-business) | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/f7d0a702-bd9f-4fb6-9d1c-b775d2e1d29b?from=github-business) |
 | **PCL Construction** | Administrative, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/f06103e6-b92e-4b54-8ff6-ae1b93b2fdb3?from=github-business) |
 | ↳ | HSE, Intern | Edmonton, AB | Winter 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/259f54c2-b2b9-4341-9772-d23e1140f735?from=github-business) |
+| **RBC** | L&D Associate, Intern | Toronto, ON | 12 or 16 months | Dec 28 | [Apply ↗](https://coawp.com/go/eefe7c02-20bf-4761-be56-d991f900dfc1?from=github-business) |
+| ↳ | Wealth Management, Summer Associate | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/3cd15145-886d-4a0c-9565-4479ee2b5c4b?from=github-business) |
 | **BMO** | Private Wealth Administrative Assistant, Co-op | [Winnipeg, MB](https://coawp.com/go/1cd8cebf-53e8-4aa5-a10f-8a0938d70deb?from=github-business)<br>[Edmonton, AB](https://coawp.com/go/3009aae1-2822-4f1a-9cbe-b27b3b08e2c7?from=github-business)<br>[Oakville, ON](https://coawp.com/go/85c6628e-3655-4b02-bccd-451a5c52785a?from=github-business)<br>[Kamloops, BC](https://coawp.com/go/bbdb6d43-eb22-4fc3-9755-d1db1eb5f06a?from=github-business)<br><sub>[+3 more postings](https://coawp.com/?near=6167865&radius=country&field=business&company=bmo&q=%22Private%20Wealth%20Administrative%20Assistant%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=business)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/1cd8cebf-53e8-4aa5-a10f-8a0938d70deb?from=github-business) |
 | ↳ | Process Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/e84f5f3f-e8ca-4f05-b30b-1b7610674496?from=github-business) |
 | ↳ | Trade Desk Support Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/57de48c4-e958-45d2-9322-2e1e86489534?from=github-business) |
