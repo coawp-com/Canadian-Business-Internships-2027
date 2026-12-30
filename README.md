@@ -2,21 +2,21 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **538 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **544 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
-Top cities: Toronto, Montréal, Vancouver, Dorval and Edmonton. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
+Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 40 added in the past 7 days</sub>
+<sub>The newest 5 of 46 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Cintas** | Intern | Montréal, QC | — | Dec 29 | [Apply ↗](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business) |
-| **Fleetway** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/4927b3f1-44b6-43bd-a558-a109d98974db?from=github-business) |
-| **J.D. Irving** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/aa0644f9-6e26-4322-b020-f3b06ceb02e9?from=github-business) |
-| **Kawartha Credit Union** | Administrative – Support Services, Intern | Peterborough, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/f7773acf-5cab-428b-8456-962a85742cd6?from=github-business) |
-| **County of Grey** | Human Resources, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/1dd09a38-0be3-4ec8-bb20-b6206fe2115a?from=github-business) |
+| **Fleetway** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4de08e12-c4cd-40a2-9216-24c97994792f?from=github-business) |
+| **J.D. Irving** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/75909578-9963-4b6f-ae7f-127d1ca8783e?from=github-business) |
+| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/1e425779-e942-4924-a4e5-37c9c91a8892?from=github-business) |
+| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/a47a23a0-4df6-4550-923c-d56625cb665e?from=github-business) |
+| **Fleetway** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4ff0a9ad-65c3-40d1-bcd3-65e9fc2a0976?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,10 +26,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
-| [Business Operations](#business-operations) | 300 | 28 |
+| [Business Operations](#business-operations) | 304 | 32 |
 | [Marketing & Communications](#marketing--communications) | 85 | 4 |
 | [Sales & Business Development](#sales--business-development) | 39 | 0 |
-| [Human Resources](#human-resources) | 71 | 6 |
+| [Human Resources](#human-resources) | 73 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
@@ -86,10 +86,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>300 open roles</sub>
+<sub>304 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/1e425779-e942-4924-a4e5-37c9c91a8892?from=github-business) |
+| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/a47a23a0-4df6-4550-923c-d56625cb665e?from=github-business) |
+| **Fleetway** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4ff0a9ad-65c3-40d1-bcd3-65e9fc2a0976?from=github-business) |
+| **J.D. Irving** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/bcc75d7a-c235-4196-b0b7-9e61ce541179?from=github-business) |
 | **Cintas** | Intern | [Montréal, QC](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business)<br>[London, ON](https://coawp.com/go/88d3d479-73dc-4975-9c0f-96b91159c553?from=github-business)<br>[Mississauga, ON](https://coawp.com/go/3644dff5-3453-4093-993c-2acbdbfc430c?from=github-business) | — | Dec 29 | [Apply ↗](https://coawp.com/go/1cbf9755-00b2-4761-9375-a940d64b682f?from=github-business) |
 | **Fleetway** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/4927b3f1-44b6-43bd-a558-a109d98974db?from=github-business) |
 | **J.D. Irving** | Logistics Administrator, Intern | Saint John, NB<br>Canada | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/aa0644f9-6e26-4322-b020-f3b06ceb02e9?from=github-business) |
@@ -507,10 +511,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Human Resources
 
-<sub>71 open roles</sub>
+<sub>73 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Fleetway** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4de08e12-c4cd-40a2-9216-24c97994792f?from=github-business) |
+| **J.D. Irving** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/75909578-9963-4b6f-ae7f-127d1ca8783e?from=github-business) |
 | **County of Grey** | Human Resources, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/1dd09a38-0be3-4ec8-bb20-b6206fe2115a?from=github-business) |
 | **CN** | Labour Relations – Transportation East and West, Intern | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/37779f23-74d6-441a-90ad-ec252fa5b82c?from=github-business) |
 | **PCL Construction** | Human Resources Programs, Intern | Edmonton, AB | 4 months | Dec 28 | [Apply ↗](https://coawp.com/go/a98ece7e-2b12-4691-96e1-caa325226cb9?from=github-business) |
