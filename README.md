@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **566 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **567 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 44 | 3 |
+| [Consulting & Strategy](#consulting--strategy) | 45 | 3 |
 | [Business Operations](#business-operations) | 315 | 36 |
 | [Marketing & Communications](#marketing--communications) | 89 | 5 |
 | [Sales & Business Development](#sales--business-development) | 45 | 1 |
@@ -35,7 +35,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>44 open roles</sub>
+<sub>45 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -44,6 +44,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **RBC** | Enterprise Strategic Client Group – Sports Advisory, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6d06beba-ebcc-490b-8788-5393ed05ee17?from=github-business) |
 | **Pharmascience** | Change Management – Leaders of Tomorrow, Intern | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/969e60b2-c48a-46c0-807d-beaaefb8d5a7?from=github-business) |
 | **BDO Canada** | Management Consulting, Co-op | Toronto, ON<br>Ottawa, ON | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bdcc3553-86f3-4e44-9b19-921f03d990c6?from=github-business) |
+| **OLG** | Enterprise Strategy (CEO's Office) MBA, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/ebd72214-936f-4e75-8ea3-82689c57aa39?from=github-business) |
 | **Pharmascience** | Strategy, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/c4866777-ca41-43e8-aabe-7b9728394757?from=github-business) |
 | **Ontario Energy Board** | Strategy & Transformation, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/8deb1e4a-1ad4-49c9-beb6-33c5d974a774?from=github-business) |
 | **CN** | Strategy – Indigenous, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 16 | [Apply ↗](https://coawp.com/go/c2c2416e-be36-4cb9-8785-27fde4abfa2b?from=github-business) |
