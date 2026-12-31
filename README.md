@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **547 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **548 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
 | [Business Operations](#business-operations) | 305 | 34 |
-| [Marketing & Communications](#marketing--communications) | 87 | 5 |
+| [Marketing & Communications](#marketing--communications) | 88 | 5 |
 | [Sales & Business Development](#sales--business-development) | 39 | 1 |
 | [Human Resources](#human-resources) | 73 | 8 |
 
@@ -379,7 +379,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>87 open roles</sub>
+<sub>88 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -415,6 +415,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CN** | Corporate Communications, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 15 | [Apply ↗](https://coawp.com/go/8ecd92fd-924f-4b19-bab0-1febf5f8a197?from=github-business) |
 | **CPP Investments** | Public Affairs & Communications, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/3d58e380-87ad-47fc-9733-328b263cb812?from=github-business) |
 | **Manulife** | Meeting & Event Management, Intern | Toronto, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ccbf1faa-9ca1-4faa-9151-fab3cd1d2419?from=github-business) |
+| **Zeno Group** | Brand, Intern | Toronto, ON | — | Dec 15 | [Apply ↗](https://coawp.com/go/fa8071f0-e937-4f13-8dec-683c2fdb7055?from=github-business) |
 | **Town of Lakeshore** | Communications, Co-op | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/0e1e5241-0ab7-4834-a526-b3ff708ecdda?from=github-business) |
 | **CDPQ** | Stagiaire, Relations d’affaires Québec (dès mai 2027) | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/5bfe8513-4714-49e9-a0c2-94cf84307684?from=github-business) |
 | **RBC** | CLAO Communications & Engagement Coordinator, Intern | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/76405d11-c730-418c-a812-5a7d235844c5?from=github-business) |
