@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **549 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **550 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 50 added in the past 7 days</sub>
+<sub>The newest 5 of 51 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
-| [Business Operations](#business-operations) | 304 | 34 |
+| [Business Operations](#business-operations) | 305 | 35 |
 | [Marketing & Communications](#marketing--communications) | 88 | 5 |
 | [Sales & Business Development](#sales--business-development) | 41 | 1 |
 | [Human Resources](#human-resources) | 73 | 8 |
@@ -86,7 +86,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>304 open roles</sub>
+<sub>305 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -113,6 +113,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Trade Desk Support Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/57de48c4-e958-45d2-9322-2e1e86489534?from=github-business) |
 | ↳ | Trade Desk Support Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/c45d88a3-2cdf-46e3-a175-8a55c5f5bbde?from=github-business) |
 | ↳ | Wealth Digital First Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/e79a596c-3205-42ea-bcf0-a83d7ab2789f?from=github-business) |
+| **Manulife** | General Account Investments – Business Architecture, Intern | Toronto, ON | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/2693bb34-7589-45e2-8010-99e9fea06d78?from=github-business) |
 | **Celestica** | Planning Associate, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/c97d450f-3b2c-4bad-ac26-b20053e9b0ea?from=github-business) |
 | ↳ | Material Pricing and Product Data, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/00c54ca1-b25e-4fa9-8948-1131c076d531?from=github-business) |
 | ↳ | Process and Applications – SCM, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/e427ca66-eac7-4e69-a865-ea0d06d4bee2?from=github-business) |
