@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter,
 
 ## New this week
 
-<sub>The newest 5 of 51 added in the past 7 days</sub>
+<sub>The newest 5 of 52 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Buyer, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/17d2d57e-6b1c-47d6-9fdd-9de29899c1f6?from=github-business) |
 | **GLEN GROUP** | Marketing, Intern | Richmond, BC | — | Dec 30 | [Apply ↗](https://coawp.com/go/c1c4b178-6763-48c8-b92f-a40be384226d?from=github-business) |
 | **Fleetway** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4de08e12-c4cd-40a2-9216-24c97994792f?from=github-business) |
 | **J.D. Irving** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/75909578-9963-4b6f-ae7f-127d1ca8783e?from=github-business) |
 | **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/1e425779-e942-4924-a4e5-37c9c91a8892?from=github-business) |
-| **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/a47a23a0-4df6-4550-923c-d56625cb665e?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
-| [Business Operations](#business-operations) | 315 | 35 |
+| [Business Operations](#business-operations) | 315 | 36 |
 | [Marketing & Communications](#marketing--communications) | 89 | 5 |
 | [Sales & Business Development](#sales--business-development) | 45 | 1 |
 | [Human Resources](#human-resources) | 73 | 8 |
@@ -90,6 +90,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Buyer, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/17d2d57e-6b1c-47d6-9fdd-9de29899c1f6?from=github-business) |
 | **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/1e425779-e942-4924-a4e5-37c9c91a8892?from=github-business) |
 | **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/a47a23a0-4df6-4550-923c-d56625cb665e?from=github-business) |
 | **Fleetway** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4ff0a9ad-65c3-40d1-bcd3-65e9fc2a0976?from=github-business) |
@@ -281,7 +282,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Town of Ajax** | Summer Student – Environmental Services | Canada | 4 months | Dec 3 | [Apply ↗](https://coawp.com/go/f0193143-bf94-4c6c-b477-22417d71a103?from=github-business) |
 | **Guillevin** | Operations, Co-op | Concord, ON | 4 or 8 months | Dec 2 | [Apply ↗](https://coawp.com/go/0ef80ad4-9a5a-4f1e-a07e-d03ab3a01ee3?from=github-business) |
 | **Trimble** | Production, Intern | Richmond Hill, ON<br>Vaughan, ON | — | Dec 2 | [Apply ↗](https://coawp.com/go/f8cf89f4-0173-4ad0-9d54-2a6b4b48db73?from=github-business) |
-| **Celestica** | Buyer, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/17d2d57e-6b1c-47d6-9fdd-9de29899c1f6?from=github-business) |
 | **Ontario Energy Board** | Facilities – Business Continuity Management, Co-op | Toronto, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/a77a3703-4640-48e3-bccf-8afa46f7c9f2?from=github-business) |
 | ↳ | Procurement, Co-op | Toronto, ON | 8 months | Dec 1 | [Apply ↗](https://coawp.com/go/19465cea-bf70-485f-a29e-92c16c3cd14b?from=github-business) |
 | **Schaeffler** | Master Planning & Logistics – Aerospace, Co-op | Stratford, ON | Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/01a966b6-e7c8-474c-9d71-5a26a8ffa4b9?from=github-business) |
