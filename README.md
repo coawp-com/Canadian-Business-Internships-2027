@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **565 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **566 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 52 added in the past 7 days</sub>
+<sub>The newest 5 of 53 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 43 | 2 |
+| [Consulting & Strategy](#consulting--strategy) | 44 | 3 |
 | [Business Operations](#business-operations) | 315 | 36 |
 | [Marketing & Communications](#marketing--communications) | 89 | 5 |
 | [Sales & Business Development](#sales--business-development) | 45 | 1 |
@@ -35,10 +35,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Consulting & Strategy
 
-<sub>43 open roles</sub>
+<sub>44 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Marsh McLennan** | Oliver Wyman – Summer 2027 Intern – Montreal | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/edf7a43b-d352-4a4c-a0db-526ce22d0524?from=github-business) |
 | **Kinross Gold** | Analyst – Technical Services, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/7b3b26d6-be2b-40d5-8748-768c46c407fc?from=github-business) |
 | **RBC** | Enterprise Strategic Client Group – Sports Advisory, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6d06beba-ebcc-490b-8788-5393ed05ee17?from=github-business) |
 | **Pharmascience** | Change Management – Leaders of Tomorrow, Intern | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/969e60b2-c48a-46c0-807d-beaaefb8d5a7?from=github-business) |
