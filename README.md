@@ -2,21 +2,21 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **558 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **560 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Toronto, Montréal, Saint John, Dorval and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 54 added in the past 7 days</sub>
+<sub>The newest 5 of 56 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Ericsson** | Communications, Intern | Montréal, QC | 4 months | Dec 31 | [Apply ↗](https://coawp.com/go/6548bed9-5543-4319-a698-aec6b9de2c7f?from=github-business) |
 | **Celestica** | Buyer, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/17d2d57e-6b1c-47d6-9fdd-9de29899c1f6?from=github-business) |
+| **RBC** | Communications Analyst – CAE Group, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/8a86e846-5d31-434f-99a0-e900a243b6ce?from=github-business) |
+| ↳ | Procurement Analyst – Technology, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/81404297-b3e1-4a72-8d4c-c07fe080bbbe?from=github-business) |
 | **GLEN GROUP** | Marketing, Intern | Richmond, BC | — | Dec 30 | [Apply ↗](https://coawp.com/go/c1c4b178-6763-48c8-b92f-a40be384226d?from=github-business) |
-| **Fleetway** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4de08e12-c4cd-40a2-9216-24c97994792f?from=github-business) |
-| **J.D. Irving** | HR Administrator, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/75909578-9963-4b6f-ae7f-127d1ca8783e?from=github-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,8 +26,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 44 | 3 |
-| [Business Operations](#business-operations) | 308 | 37 |
-| [Marketing & Communications](#marketing--communications) | 90 | 6 |
+| [Business Operations](#business-operations) | 309 | 38 |
+| [Marketing & Communications](#marketing--communications) | 91 | 7 |
 | [Sales & Business Development](#sales--business-development) | 43 | 1 |
 | [Human Resources](#human-resources) | 73 | 7 |
 
@@ -87,11 +87,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>308 open roles</sub>
+<sub>309 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Celestica** | Buyer, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/17d2d57e-6b1c-47d6-9fdd-9de29899c1f6?from=github-business) |
+| **RBC** | Procurement Analyst – Technology, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/81404297-b3e1-4a72-8d4c-c07fe080bbbe?from=github-business) |
 | **Fleetway** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/1e425779-e942-4924-a4e5-37c9c91a8892?from=github-business) |
 | **J.D. Irving** | Operations Assistant, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/a47a23a0-4df6-4550-923c-d56625cb665e?from=github-business) |
 | **Fleetway** | Maintenance Planner, Intern | Saint John, NB | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/4ff0a9ad-65c3-40d1-bcd3-65e9fc2a0976?from=github-business) |
@@ -384,11 +385,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>90 open roles</sub>
+<sub>91 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Ericsson** | Communications, Intern | Montréal, QC | 4 months | Dec 31 | [Apply ↗](https://coawp.com/go/6548bed9-5543-4319-a698-aec6b9de2c7f?from=github-business) |
+| **RBC** | Communications Analyst – CAE Group, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/8a86e846-5d31-434f-99a0-e900a243b6ce?from=github-business) |
 | **GLEN GROUP** | Marketing, Intern | Richmond, BC | — | Dec 30 | [Apply ↗](https://coawp.com/go/c1c4b178-6763-48c8-b92f-a40be384226d?from=github-business) |
 | **County of Grey** | Tourism Marketing – Economic Development, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/d388483a-e9db-49af-bf62-ab718b30c055?from=github-business) |
 | **BMO** | Marketing Coordinator, Co-op | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/859ec182-c6a8-48c7-8107-e37b5e810723?from=github-business) |
