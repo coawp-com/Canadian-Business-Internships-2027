@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **559 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **558 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Montréal, Saint John, Dorval and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 44 | 3 |
-| [Business Operations](#business-operations) | 309 | 36 |
+| [Business Operations](#business-operations) | 308 | 36 |
 | [Marketing & Communications](#marketing--communications) | 91 | 7 |
 | [Sales & Business Development](#sales--business-development) | 42 | 1 |
 | [Human Resources](#human-resources) | 73 | 7 |
@@ -87,7 +87,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>309 open roles</sub>
+<sub>308 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -229,7 +229,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Velocity – Finance, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/9d97e906-9633-4584-bddc-ae332905594f?from=github-business) |
 | ↳ | Velocity – Tangerine Client Solutions (Product), Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/871b1d03-d059-43ea-8c6e-8fc3e7122451?from=github-business) |
 | ↳ | Velocity Operations, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/dd51e93d-59be-41a8-8293-d68d2068bba6?from=github-business) |
-| **SaskPower** | Administration, Intern | Saskatchewan | Summer 2027<br><sub>4 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/44ce6d44-1670-4985-82f4-05e3a236349a?from=github-business) |
 | **Parrish & Heimbecker** | Operations, Intern | [Lethbridge, AB](https://coawp.com/go/3733f6e5-a2d1-4ff2-be43-9ed417875711?from=github-business)<br>[North Battleford, SK](https://coawp.com/go/e80932ec-b730-4cd6-afe0-7a5d08883675?from=github-business) | 4 months | Dec 11 | [Apply ↗](https://coawp.com/go/3733f6e5-a2d1-4ff2-be43-9ed417875711?from=github-business) |
 | **Deloitte** | Analyst, Executive Office – Impact Reporting, Co-op | Toronto, ON | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/facca53a-f5a5-461c-a02a-72745cb01268?from=github-business) |
 | **Michelin** | Production Summer Student | Bridgewater, NS | 4 months | Dec 10 | [Apply ↗](https://coawp.com/go/6c38f973-c692-4de5-b8e3-d876c6bfe8b3?from=github-business) |
