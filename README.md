@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **559 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **558 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 3 |
-| [Business Operations](#business-operations) | 310 | 38 |
+| [Business Operations](#business-operations) | 309 | 38 |
 | [Marketing & Communications](#marketing--communications) | 90 | 6 |
 | [Sales & Business Development](#sales--business-development) | 42 | 1 |
 | [Human Resources](#human-resources) | 74 | 7 |
@@ -86,7 +86,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Business Operations
 
-<sub>310 open roles</sub>
+<sub>309 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -307,7 +307,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Hitachi** | Logistics and Inventory Management, Intern<br><sub>Requires French</sub> | Varennes, QC | — | Nov 16 | [Apply ↗](https://coawp.com/go/d1d3ffd9-a663-4f2b-8b14-82548c43669b?from=github-business) |
 | **Saputo** | Maintenance Administrator, Intern | [Port Coquitlam, BC](https://coawp.com/go/468b3722-2066-44fc-8ae5-1ea67775f62f?from=github-business)<br>[Red Deer, AB](https://coawp.com/go/62e2a58d-ba1e-4950-8608-9c62a0d39924?from=github-business) | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/468b3722-2066-44fc-8ae5-1ea67775f62f?from=github-business) |
 | ↳ | Maintenance, Intern | Edmonton, AB | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/781f6f4c-d8fa-4892-97e6-78f124a5b2d5?from=github-business) |
-| **ventureLAB** | Innovation Space Operations, Intern | Markham, ON | — | Nov 15 | [Apply ↗](https://coawp.com/go/94486387-fcde-49a8-98a7-cfca00e18a80?from=github-business) |
 | **Grainger** | Analyst, Intern | Caledon, ON | — | Nov 12 | [Apply ↗](https://coawp.com/go/7d929f2b-13e4-4aa8-b2ac-c059a5a7ef50?from=github-business) |
 | ↳ | Inventory Analyst, Intern | Thornhill, ON | Summer 2027<br><sub>4 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/18d979f7-1bb6-452f-afda-26816aac8eb6?from=github-business) |
 | ↳ | Merchandising Supplier Management, Intern | Thornhill, ON | — | Nov 12 | [Apply ↗](https://coawp.com/go/9f974f4e-3cf4-48d5-9d5d-9314e14bdde1?from=github-business) |
