@@ -2,7 +2,7 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **558 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **559 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Business Operations](#business-operations) | 310 | 38 |
 | [Marketing & Communications](#marketing--communications) | 90 | 6 |
 | [Sales & Business Development](#sales--business-development) | 42 | 1 |
-| [Human Resources](#human-resources) | 73 | 7 |
+| [Human Resources](#human-resources) | 74 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [business in the US](https://github.com/coawp-com/US-Business-Internships-2027).
 
@@ -527,7 +527,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Human Resources
 
-<sub>73 open roles</sub>
+<sub>74 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -539,6 +539,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Human Resources, Intern | Edmonton, AB | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/760fa390-c94b-4035-a4d4-0ff913294b87?from=github-business) |
 | **Township of Springwater** | People & Talent, Student | Ontario | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/101c0547-64d1-45ae-bc2d-c970a13cfb69?from=github-business) |
 | **QSL** | Human Resources, Intern | Québec, QC | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/1d0e54d3-0a97-46bb-a82f-48922097eda0?from=github-business) |
+| **Bird Construction** | People & Culture, Co-op | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/aa23cdce-9e48-4b50-b782-d32c9c081f63?from=github-business) |
 | **GM Financial** | Talent Acquisition, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 23 | [Apply ↗](https://coawp.com/go/a9283ed9-42e2-4051-a547-ca20da882265?from=github-business) |
 | **Pharmascience** | Total Rewards, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/2ef47e7f-19f3-4251-9f9f-5127ac43c45d?from=github-business) |
 | **Circle K** | Human Resources, Intern<br><sub>Requires French</sub> | Laval, QC | 2 months | Dec 22 | [Apply ↗](https://coawp.com/go/3fc473f8-d770-4b78-8631-c92cd9648e84?from=github-business) |
