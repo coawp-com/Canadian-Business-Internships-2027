@@ -2,13 +2,13 @@
 
 # Canadian Business Internships 2027
 
-Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **556 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Winter 2027 business internships and co-ops in Canada, in operations, marketing, sales, consulting, strategy and HR. **557 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: Toronto, Montréal, Saint John, Vancouver and Dorval. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 55 added in the past 7 days</sub>
+<sub>The newest 5 of 56 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 3 |
 | [Business Operations](#business-operations) | 308 | 38 |
-| [Marketing & Communications](#marketing--communications) | 89 | 6 |
+| [Marketing & Communications](#marketing--communications) | 90 | 7 |
 | [Sales & Business Development](#sales--business-development) | 42 | 1 |
 | [Human Resources](#human-resources) | 74 | 7 |
 
@@ -382,7 +382,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Marketing & Communications
 
-<sub>89 open roles</sub>
+<sub>90 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -391,6 +391,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **GLEN GROUP** | Marketing, Intern | Richmond, BC | — | Dec 30 | [Apply ↗](https://coawp.com/go/c1c4b178-6763-48c8-b92f-a40be384226d?from=github-business) |
 | **County of Grey** | Tourism Marketing – Economic Development, Intern | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/d388483a-e9db-49af-bf62-ab718b30c055?from=github-business) |
 | **BMO** | Marketing Coordinator, Co-op | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/859ec182-c6a8-48c7-8107-e37b5e810723?from=github-business) |
+| **OMERS** | Retail Marketing, Intern | Richmond Hill, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/59e24200-cbc9-4610-8377-122d98de759a?from=github-business) |
 | **Proofpoint** | Field Marketing Programs, Intern | Toronto, ON | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/ab4b8012-dbd5-468c-baf3-91ff08f8d621?from=github-business) |
 | **PCL Construction** | Marketing, Intern | Richmond, BC | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1b6e2134-346b-481c-aa15-2c2c15b421f2?from=github-business) |
 | **Sun Life** | Product and Channel Marketing, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1f306e6d-3a80-4a85-b049-7669a914983a?from=github-business) |
